@@ -1,6 +1,6 @@
 MIT License
 
-Copyright (c) 2026 [Richie]
+Copyright (c) 2026 [YOUR NAME]
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
@@ -25,3 +25,5 @@ SOFTWARE.
 Third-party components are NOT covered by this license. The Stockfish 18 engine
 file (stockfish-18-asm.js) is licensed under GPL-3.0 by its authors. See
 THIRD-PARTY.md for its notice and source links.
+
+Variant icons (Chess960 and Atomic) are from Chess.com’s brand resources and remain the property of Chess.com, LLC. They are not covered by the MIT licence above.
