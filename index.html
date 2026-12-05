@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8">
+<html lang="en"><head><script src="coi-serviceworker.js"></script><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Cheater’s Chess</title>
 <style>
@@ -273,7 +273,7 @@ body.inmenu .top,body.inmenu .main,body.inmenu .side,body.inmenu .nb{visibility:
 <div class="grp"><b>Appearance</b><div class="seg" data-k="theme"></div></div>
 <div class="grp"><b>Language</b><div class="seg" data-k="lang"></div></div>
 <div class="grp"><b>Background</b><div id="bgbox"></div></div>
-<div class="grp"><label><input type="checkbox" data-t="hints"> Show legal moves</label><label><input type="checkbox" data-t="hl"> Highlight last move</label><label><input type="checkbox" data-t="shuffle"> Shuffled starting position</label><label><input type="checkbox" data-t="flip"> Flip board each turn (pass &amp; play)</label><label><input type="checkbox" data-t="rotb"> Turn black pieces 180° (pass &amp; play)</label><label><input type="checkbox" data-t="noResign"> Disable resigning</label></div>
+<div class="grp"><label><input type="checkbox" data-t="hints"> Show legal moves</label><label><input type="checkbox" data-t="hl"> Highlight last move</label><label><input type="checkbox" data-t="shuffle"> Shuffled starting position</label><label><input type="checkbox" data-t="flip"> Flip board each turn (pass &amp; play)</label><label><input type="checkbox" data-t="rotb"> Turn black pieces 180° (pass &amp; play)</label><label>Engine <select id="engsel"><option value="18">Stockfish 18 (single)</option><option value="18mt">Stockfish 18 (multi-thread)</option><option value="19">Stockfish 19 (single)</option><option value="19mt">Stockfish 19 (multi-thread)</option></select></label><label><input type="checkbox" data-t="noResign"> Disable resigning</label></div>
 <button class="pri" id="sd">Done</button>
 </div></div>
 
@@ -393,7 +393,7 @@ let B,sel,ls=[],last,snap,over,busy,endMsg,pm=[],started=false,gid=0,st={c:0},tt
 const later=(f,ms)=>{const g=gid;setTimeout(()=>{if(g===gid)f()},ms)};
 
 /* ---- settings ---- */
-const S={lang:"en",rotb:false,rated:true,bg:"default",bgColor:"#2b2f33",bgColor2:"#0f4c75",bgDim:20,fog:false,rating:1000,sfms:500,noResign:false,tcMin:10,tcInc:0,tc:"off",rlock:false,mode:"bot",bot:"r",seat:"r",nick:"",flip:false,shuffle:false,cheat:10,snd:true,vol:70,board:"forest",theme:"auto",hints:true,hl:true,speed:450};
+const S={lang:"en",eng:"18",rotb:false,rated:true,bg:"default",bgColor:"#2b2f33",bgColor2:"#0f4c75",bgDim:20,fog:false,rating:1000,sfms:500,noResign:false,tcMin:10,tcInc:0,tc:"off",rlock:false,mode:"bot",bot:"r",seat:"r",nick:"",flip:false,shuffle:false,cheat:10,snd:true,vol:70,board:"forest",theme:"auto",hints:true,hl:true,speed:450};
 try{Object.assign(S,JSON.parse(localStorage.getItem("cc2")||"{}"))}catch(e){}
 try{if(localStorage.getItem("cc_defaults")!=="2"){S.shuffle=false;S.flip=false;localStorage.setItem("cc_defaults","2");localStorage.setItem("cc2",JSON.stringify(S))}}catch(e){}
 if(/^\d+\+\d+$/.test(S.tc)){const[a,b]=S.tc.split("+").map(Number);S.tc="T"+a*60+"+"+b}
@@ -4924,9 +4924,9 @@ const k=i;h[k].a=analyzePly(k);i++;prog.textContent="Analyzing "+i+"/"+h.length+
 const SF_URL="https://cdn.jsdelivr.net/npm/stockfish@18.0.5/bin/stockfish-18-asm.js",SF_LOAD_MS=40000;
 let sfW=null,sfP=null,sfWait=null,sfLast=null,sfLast2=null,sf960=null,sfHow="",sfWhy="",sfQ=Promise.resolve();
 async function sfText(){const el=document.getElementById("sf-src");if(el&&el.textContent.length>1e6)return el.textContent;
-for(const u of[CFG.stockfishURL||"stockfish-18-asm.js",SF_URL]){try{const r=await fetch(u);if(r.ok){const t=await r.text();if(t.length>1e6)return t}}catch(e){}}throw new Error("the engine file isn’t available here")}
-function sfCdnUrl(){const JS="https://cdn.jsdelivr.net/npm/stockfish@18.0.8/bin/stockfish-18-single.js",WASM="https://cdn.jsdelivr.net/npm/stockfish@18.0.8/bin/stockfish-18-single.wasm";const script="self.Module={locateFile:function(f){return f.indexOf('.wasm')>-1?"+JSON.stringify(WASM)+":"+JSON.stringify(JS)+"}};importScripts("+JSON.stringify(JS)+");";return URL.createObjectURL(new Blob([script],{type:"text/javascript"}))}
-function sfLoad(){if(sfP)return sfP;sfP=(async()=>{const why=[];try{await sfStart("wasm",sfCdnUrl());sfHow="wasm";return}catch(e){why.push("wasm engine: "+e.message)}let src;try{src=await sfText()}catch(e){sfWhy=why.concat(e.message).join("; ");throw e}
+for(const u of[S.eng==="19"?"engine19/stockfish-19-asm.js":(CFG.stockfishURL||"stockfish-18-asm.js"),SF_URL]){try{const r=await fetch(u);if(r.ok){const t=await r.text();if(t.length>1e6)return t}}catch(e){}}throw new Error("the engine file isn’t available here")}
+function sfCdnUrl(){const v=S.eng==="19"?"stockfish@19.0.1/bin/stockfish-19-single":"stockfish@18.0.8/bin/stockfish-18-single";const JS="https://cdn.jsdelivr.net/npm/"+v+".js",WASM="https://cdn.jsdelivr.net/npm/"+v+".wasm";const script="self.Module={locateFile:function(f){return f.indexOf('.wasm')>-1?"+JSON.stringify(WASM)+":"+JSON.stringify(JS)+"}};importScripts("+JSON.stringify(JS)+");";return URL.createObjectURL(new Blob([script],{type:"text/javascript"}))}
+function sfLoad(){if(sfP)return sfP;sfP=(async()=>{const why=[];if((S.eng==="18mt"||S.eng==="19mt")&&self.crossOriginIsolated){try{await sfStart("wasm",S.eng==="19mt"?"engine-mt19/stockfish-19.js":"engine-mt18/stockfish-18.js");sfHow="wasm-mt";return}catch(e){why.push("multi-thread engine: "+e.message)}}if(!S.eng.endsWith("mt")&&self.crossOriginIsolated){try{await sfStart("wasm",S.eng==="19"?"engine19/stockfish-19-single.js":"engine18/stockfish-18.js");sfHow="wasm-local";return}catch(e){why.push("local engine: "+e.message)}}try{await sfStart("wasm",sfCdnUrl());sfHow="wasm";return}catch(e){why.push("wasm engine: "+e.message)}let src;try{src=await sfText()}catch(e){sfWhy=why.concat(e.message).join("; ");throw e}
 for(const how of["worker","page"]){try{await sfStart(how,src);sfHow=how;return}catch(e){why.push((how==="worker"?"background worker: ":"in the page: ")+e.message)}}sfWhy=why.join("; ");throw new Error(sfWhy)})();return sfP}
 function sfStart(how,src){return new Promise((res,rej)=>{let done=false,t=null;const fail=m=>{if(done)return;done=true;clearTimeout(t);try{sfW&&sfW.terminate&&sfW.terminate()}catch(e){}sfW=null;rej(new Error(m))};t=setTimeout(()=>fail("no reply within "+(how==="wasm"?150:SF_LOAD_MS/1000)+" s"),how==="wasm"?150000:SF_LOAD_MS);
 const hs=()=>{sfW.onmessage=e=>{const l=String(e.data||"");if(l==="uciok")sfW.postMessage("isready");else if(l==="readyok"&&!done){done=true;clearTimeout(t);sfW.onmessage=sfMsg;sfW.postMessage("setoption name Hash value 16");sfW.postMessage("setoption name MultiPV value 2");res()}};sfW.postMessage("uci")};
@@ -8076,7 +8076,7 @@ async function setPic(f,msg){if(!f)return;msg.textContent="Saving picture…";
 $("#pb").onclick=()=>{$("#menu").hidden=true;$("#prof").hidden=false;$("#pname").value=S.nick||"";
  if(nameOk&&S.nick)showProfile(S.nick);else{$("#pmsg").textContent="Log in to see your profile, or look up another player.";$("#pcard").innerHTML=""}};
 $("#pgo").onclick=()=>{const n=$("#pname").value.trim();if(n)showProfile(n)};
-$("#fdbtn").onclick=feedOpen;$("#pclose").onclick=()=>{$("#prof").hidden=true;openMenu()};
+$("#fdbtn").onclick=feedOpen;$("#engsel").value=S.eng||"18";$("#engsel").onchange=()=>{S.eng=$("#engsel").value;save();sfP=null;try{sfW&&sfW.terminate&&sfW.terminate()}catch(e){}sfW=null;sfHow=""};$("#pclose").onclick=()=>{$("#prof").hidden=true;openMenu()};
 
 /* ---- Firestore: Elo profiles and game history ---- */
 const fbOn=()=>!!(DBN&&DBN.fb&&DBN.fs);
