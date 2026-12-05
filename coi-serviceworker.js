@@ -124,13 +124,19 @@ if (typeof window === 'undefined') {
 
 // Joins the split WASM parts in the engine folder into one file for the engine loader.
 async function sfJoin(dir, base) {
+    const key = dir + base + ".wasm.joined-v1";
+    try {
+        const cache = await caches.open("sf-wasm-v1");
+        const hit = await cache.match(key);
+        if (hit) return hit;
+    } catch (e) {}
     const bufs = [];
     for (const x of ["aa", "ab", "ac", "ad", "ae"]) {
         const r = await fetch(dir + base + ".wasm.part-" + x);
         if (!r.ok) throw new Error("engine part missing: " + x);
         bufs.push(await r.blob());
     }
-    return new Response(new Blob(bufs, { type: "application/wasm" }), {
+    const out = new Response(new Blob(bufs, { type: "application/wasm" }), {
         status: 200,
         headers: {
             "Content-Type": "application/wasm",
@@ -138,4 +144,9 @@ async function sfJoin(dir, base) {
             "Cross-Origin-Resource-Policy": "same-origin"
         }
     });
+    try {
+        const cache = await caches.open("sf-wasm-v1");
+        await cache.put(key, out.clone());
+    } catch (e) {}
+    return out;
 }
