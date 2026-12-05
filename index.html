@@ -4970,7 +4970,7 @@ for(const q of[i,i+1])if(q<h.length&&h[q].a&&h[q].a.raw){delete h[q].a;sfRate(h,
 return"done"}
 async function rvAnalyze(){if(hist.atomic===true||(hist.atomic===undefined&&atomicOn)){$("#rveng").textContent="Atomic game: chess engines don’t know atomic rules, so these moves aren’t rated.";$("#rvnote").textContent="";$("#rvprog").textContent="";return}if(hist.fog){$("#rveng").textContent="Fog of war game: all pieces are shown in the replay.";$("#rvnote").textContent="There is no check in fog of war, so chess engines can’t rate these moves.";$("#rvprog").textContent="";return}rvBook();const tok=++rvTok,h=hist,prog=$("#rvprog"),eng=$("#rveng"),note=$("#rvnote");eng.textContent="";note.textContent="";
 if(h.every(e=>e.a)){prog.textContent="Analysis complete.";eng.textContent=hist.engine||"";note.textContent=hist.note||"";rvSummary();rvGraph();return}
-eng.textContent="Loading Stockfish 18 (about 10 MB)…";prog.textContent="";let ok=true;try{await sfLoad()}catch(e){ok=false}
+eng.textContent="Loading Stockfish "+(S.eng.startsWith("19")?"19":"18")+"…";prog.textContent="";let ok=true;try{await sfLoad()}catch(e){ok=false}
 if(tok!==rvTok||h!==hist)return;
 if(ok){eng.textContent="Engine: Stockfish 18 (JavaScript build"+(sfHow==="page"?", running in the page":"")+", "+sfMsV()+" ms per position)";note.textContent="Ratings come from Stockfish 18 running in your browser, with a short think time per position, so it is weaker than a desktop Stockfish. Cutoffs are an approximation of chess.com’s expected-points idea, scaled to the rating above.";
 try{const r=await sfRun(tok,h);if(r==="abort")return;prog.textContent="Analysis complete.";h.engine=eng.textContent;h.note=note.textContent;rvSummary();rvGraph();rvDraw();rvCoach();return}
