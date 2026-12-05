@@ -1,1 +1,0 @@
-self.onmessage=function(e){var b=e.data;self.onmessage=null;var js=new URL("stockfish-18.js",self.location.href).href;self.Module={wasmBinary:new Uint8Array(b),locateFile:function(){return js}};importScripts(js)};
