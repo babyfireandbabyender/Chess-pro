@@ -4948,6 +4948,7 @@ function okPos(b,stm){if(spellOn)return false;if(b.some(r=>r.some(p=>p&&FAIRY[p[
 const sfScore=a=>a.kind==="mate"?(a.v>0?10000-a.v:-10000-a.v):a.v;
 const winPct=(cp,r)=>{const f=0.55+0.45*Math.min(1,Math.max(0,((r||1500)-400)/1600));return 100/(1+Math.exp(-0.00368208*f*Math.max(-1500,Math.min(1500,cp))))};
 const sfMsV=()=>+S.sfms||500;
+const sfName=()=>"Stockfish "+(S.eng.startsWith("19")?"19":"18");
 const uciMove=u=>{const f=x=>"abcdefgh".indexOf(x);return[8-u[1],f(u[0]),8-u[3],f(u[2]),u[4]?u[4].toUpperCase():undefined]};
 function uciOf(b0,m,c960){if(m[5]!==undefined)return c960?sqn(m[0],m[1])+sqn(m[0],m[5]):sqn(m[0],m[1])+sqn(m[2],m[3]);const P=b0[m[0]][m[1]][1];return sqn(m[0],m[1])+sqn(m[2],m[3])+(P==="P"&&(m[2]===0||m[2]===7)?(m[4]||"Q").toLowerCase():"")}
 function sfRate(h,i,pa){const e=h[i],bef=i?h[i-1].b:hist0,col=e.side,A=pa[i],Z=pa[i+1];if(e.a)return;
@@ -4961,7 +4962,7 @@ e.a=fin(h,i,{mb,ma,sec:A.second?sfScore(A.second):null,isBest,sacV:sacSee(bef,e)
 async function sfRun(tok,h){const prog=$("#rvprog"),n=h.length,pa=new Array(n+1).fill(null);
 for(let k=0;k<=n;k++){if(tok!==rvTok||h!==hist)return"abort";const b=k?h[k-1].b:hist0,stm=k?opp(h[k-1].side):"w";
 if(okPos(b,stm)){try{pa[k]=await sfGo(fenOf(b,stm,Math.floor(k/2)+1),sfMsV(),is960(b))}catch(e){if(!/timeout/.test(e.message))throw e}}
-prog.textContent="Stockfish 18 is analyzing: position "+(k+1)+" of "+(n+1)+"…";
+prog.textContent=sfName()+" is analyzing: position "+(k+1)+" of "+(n+1)+"…";
 if(k>=1){const i=k-1;sfRate(h,i,pa);const c=document.querySelector('#rvmoves .mc[data-i="'+i+'"]');if(c)rvCell(c,h[i]);if(ri===k){rvDraw();rvCoach()}if(k%3===0||k===n){rvSummary();rvGraph()}}}
 const sus=h.map((e,i)=>i).filter(i=>h[i].a&&h[i].a.raw&&h[i].a.drop>=10&&!h[i].book).slice(0,12),long=Math.max(sfMsV()*3,1500);
 for(let j=0;j<sus.length;j++){if(tok!==rvTok||h!==hist)return"abort";const i=sus[j];prog.textContent="Double-checking questionable move "+(j+1)+" of "+sus.length+" with a longer search…";
@@ -4972,10 +4973,10 @@ async function rvAnalyze(){if(hist.atomic===true||(hist.atomic===undefined&&atom
 if(h.every(e=>e.a)){prog.textContent="Analysis complete.";eng.textContent=hist.engine||"";note.textContent=hist.note||"";rvSummary();rvGraph();return}
 eng.textContent="Loading Stockfish "+(S.eng.startsWith("19")?"19":"18")+"…";prog.textContent="";let ok=true;try{await sfLoad()}catch(e){ok=false}
 if(tok!==rvTok||h!==hist)return;
-if(ok){const ver=S.eng.startsWith("19")?"19":"18",how={"wasm-mt":"multi-thread WASM, from jsDelivr","wasm-local":"single-thread WASM, from this site","wasm":"single-thread WASM, from jsDelivr","worker":"JavaScript build, in a background worker","page":"JavaScript build, in the page"}[sfHow]||"JavaScript build";eng.textContent="Engine: Stockfish "+ver+" ("+how+", "+sfMsV()+" ms per position)";note.textContent="Ratings come from Stockfish 18 running in your browser, with a short think time per position, so it is weaker than a desktop Stockfish. Cutoffs are an approximation of chess.com’s expected-points idea, scaled to the rating above.";
+if(ok){const ver=S.eng.startsWith("19")?"19":"18",how={"wasm-mt":"multi-thread WASM, from jsDelivr","wasm-local":"single-thread WASM, from this site","wasm":"single-thread WASM, from jsDelivr","worker":"JavaScript build, in a background worker","page":"JavaScript build, in the page"}[sfHow]||"JavaScript build";eng.textContent="Engine: Stockfish "+ver+" ("+how+", "+sfMsV()+" ms per position)";note.textContent="Ratings come from "+sfName()+" running in your browser, with a short think time per position, so it is weaker than a desktop Stockfish. Cutoffs are an approximation of chess.com’s expected-points idea, scaled to the rating above.";
 try{const r=await sfRun(tok,h);if(r==="abort")return;prog.textContent="Analysis complete.";h.engine=eng.textContent;h.note=note.textContent;rvSummary();rvGraph();rvDraw();rvCoach();return}
-catch(e){eng.textContent="Stockfish 18 stopped working, so the rest uses the built-in engine.";note.textContent="Ratings are rough estimates from a small built-in engine, not Stockfish."}}
-else{eng.textContent="Engine: built-in. Stockfish 18 couldn’t be loaded in this view ("+sfWhy+").";note.textContent="Ratings are rough estimates from a small built-in engine, not Stockfish."}
+catch(e){eng.textContent=sfName()+" stopped working, so the rest uses the built-in engine.";note.textContent="Ratings are rough estimates from a small built-in engine, not Stockfish."}}
+else{eng.textContent="Engine: built-in. "+sfName()+" couldn’t be loaded in this view ("+sfWhy+").";note.textContent="Ratings are rough estimates from a small built-in engine, not Stockfish."}
 rvAnalyzeBuiltin(tok,h)}
 function rvRecalc(){hist.forEach((e,i)=>{if(e.a&&e.a.raw)e.a=fin(hist,i,e.a.raw)});rvMoves();rvSummary();rvGo(ri)}
 function sanCands(b0,m){const P=b0[m[0]][m[1]][1],cap=isCap(b0,m);if(m[5]!==undefined)return[m[5]<m[1]?"O-O-O":"O-O"];const d=sqn(m[2],m[3]);if(P==="P")return[(cap?"abcdefgh"[m[1]]+"x":"")+d];const f="abcdefgh"[m[1]],r=String(8-m[0]),x=cap?"x":"";return[P+x+d,P+f+x+d,P+r+x+d,P+f+r+x+d]}
@@ -8076,7 +8077,7 @@ async function setPic(f,msg){if(!f)return;msg.textContent="Saving picture…";
 $("#pb").onclick=()=>{$("#menu").hidden=true;$("#prof").hidden=false;$("#pname").value=S.nick||"";
  if(nameOk&&S.nick)showProfile(S.nick);else{$("#pmsg").textContent="Log in to see your profile, or look up another player.";$("#pcard").innerHTML=""}};
 $("#pgo").onclick=()=>{const n=$("#pname").value.trim();if(n)showProfile(n)};
-$("#fdbtn").onclick=feedOpen;$("#engsel").value=S.eng||"18";$("#engsel").onchange=()=>{S.eng=$("#engsel").value;save();sfP=null;try{sfW&&sfW.terminate&&sfW.terminate()}catch(e){}sfW=null;sfHow=""};$("#pclose").onclick=()=>{$("#prof").hidden=true;openMenu()};
+window.addEventListener("load",()=>setTimeout(()=>{sfLoad().catch(()=>{})},2000));$("#fdbtn").onclick=feedOpen;$("#engsel").value=S.eng||"18";$("#engsel").onchange=()=>{S.eng=$("#engsel").value;save();sfP=null;try{sfW&&sfW.terminate&&sfW.terminate()}catch(e){}sfW=null;sfHow=""};$("#pclose").onclick=()=>{$("#prof").hidden=true;openMenu()};
 
 /* ---- Firestore: Elo profiles and game history ---- */
 const fbOn=()=>!!(DBN&&DBN.fb&&DBN.fs);
