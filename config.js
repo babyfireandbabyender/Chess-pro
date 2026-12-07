@@ -4,6 +4,6 @@
 window.CHESS_CONFIG = {
   firebase: {
     apiKey: "",     // Firebase web app "AIzaSyAZbXREGshhT4HvmnKkxrqHS-w_VTVlNQM"
-    projectId: ""   // Firebase "chess-c82cd", e.g. "my-chess-1234"
+    projectId: ""   // Firebase "chess-c82cd", e.g. "chess-c82cd"
   }
 };
