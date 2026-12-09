@@ -175,6 +175,8 @@ body.inmenu .top,body.inmenu .main,body.inmenu .side,body.inmenu .nb{visibility:
 .tog[aria-pressed=true]::after{left:22px}
 .spsd{justify-content:center;gap:8px;margin:4px 0}
 .spb[aria-pressed=true]{background:#7d8590;color:#fff;border-color:#7d8590}
+#rb .sq{position:relative}
+#rb .sq[data-forced]::after{content:"➜";position:absolute;right:1px;top:1px;font-size:11px;line-height:1;background:#8fa888;color:#fff;border-radius:50%;padding:2px 3px}
 .clk.low{color:var(--acc);border-color:var(--acc)}.clk+.tdot{margin-left:0}#rcode,#cpi{text-transform:uppercase}#ps{width:100%;margin:10px 0}#code{flex:1;min-width:0;text-transform:uppercase}
 .bc{display:flex;gap:12px;align-items:center;text-align:left;width:100%;padding:10px 12px;box-sizing:border-box}
 .bc[aria-pressed=true]{border:2px solid var(--acc);background:var(--bg)}
@@ -965,7 +967,7 @@ const CLSN=["Brilliant","Great","Best","Excellent","Book","Good","Inaccuracy","M
 const CLC={Excellent:["#7cb342","✔","#fff"],Brilliant:["#1baca6","!!","#fff"],Great:["#5c8bb0","!","#fff"],Book:["#a88865","B","#fff"],Miss:["#e0605a","✕","#fff"],Best:["#81b64c","★","#fff"],Good:["#95b776","✓","#fff"],Inaccuracy:["#f7c631","?!","#222"],Mistake:["#e58f2a","?","#fff"],Blunder:["#ca3431","??","#fff"],Special:["#8e24aa","✦","#fff"]};
 const XT={Brilliant:"A smart sacrifice: material is given up, but the position stays strong.",Great:"A critical move: the alternatives were much weaker.",Book:"Opening theory.",Miss:"Misses a chance after the opponent’s mistake."};
 const PH={Excellent:"is an excellent move",Brilliant:"is a brilliant move",Great:"is a great move",Book:"is a book move",Miss:"is a miss",Best:"is the best move",Good:"is a good move",Inaccuracy:"is an inaccuracy",Mistake:"is a mistake",Blunder:"is a blunder"};
-const ico=(k,cls)=>{const e=document.createElement("span");e.className=cls||"ic";const c=CLC[k];e.style.background=c[0];e.style.color=c[2];e.textContent=c[1];e.title=k;return e};
+const ico=(k,cls)=>{const e=document.createElement("span");e.className=cls||"ic";const c=CLC[k];e.style.background="none";e.style.borderRadius="0";e.style.boxShadow="none";e.style.color=c[0];e.style.fontWeight="800";e.textContent=c[1];e.title=k;return e};
 const BOOK=`Na3
 Na3 e5 Nc4 Nc6 e4 f5
 Na3 e5 d3 Bxa3 bxa3 d5 e3 c5 Rb1
@@ -4839,16 +4841,16 @@ const VV={P:100,N:320,B:330,R:500,Q:900,K:10000,A:650,C:820,M:1250,W:200,F:120,L
 function seeSq(b,col,r,c){const v=b[r][c];if(!v)return 0;const caps=legal(b,col).filter(m=>m[2]===r&&m[3]===c).sort((x,y)=>VV[b[x[0]][x[1]][1]]-VV[b[y[0]][y[1]][1]]);if(!caps.length)return 0;return Math.max(0,VV[v[1]]-seeSq(doM(b,caps[0]),opp(col),r,c))}
 function sacSee(bef,e){const col=e.side,them=opp(col);let a=0,b0=0;for(let r=0;r<8;r++)for(let c=0;c<8;c++){const p=e.b[r][c];if(p&&p[0]===col&&p[1]!=="K"&&p[1]!=="P")a=Math.max(a,seeSq(e.b,them,r,c));const q=bef[r][c];if(q&&q[0]===col&&q[1]!=="K"&&q[1]!=="P")b0=Math.max(b0,seeSq(bef,them,r,c))}
 const got=e.m[5]===undefined&&bef[e.m[2]][e.m[3]]?V[bef[e.m[2]][e.m[3]][1]]:0;const mp=e.b[e.m[2]][e.m[3]];const hanging=mp&&mp[0]===col&&mp[1]!=="P"&&seeSq(e.b,them,e.m[2],e.m[3])>0?Math.max(0,V[mp[1]]-got):0;return Math.max(0,a-b0-got,hanging)}
-function classify(h,i,x){const e=h[i];if(e.book)return"Book";const prev=i?h[i-1]:null,prevErr=prev&&prev.kind==="normal"&&prev.a&&prev.a.drop>=10,top=x.isBest||x.drop<=2;
+function classify(h,i,x){const e=h[i];if(e.book)return"Book";if(x.forced)return"Best";const prev=i?h[i-1]:null,prevErr=prev&&prev.kind==="normal"&&prev.a&&prev.a.drop>=10,top=x.isBest||x.drop<=2;
 if(top&&x.sac&&x.wpA>=45&&x.wpB<85)return"Brilliant";if(top&&x.wpB<90&&x.gap>=15)return"Great";if(x.isBest||x.drop<=0)return"Best";if(x.drop<=2)return"Excellent";if(x.drop<5)return"Good";
 if(prevErr&&(x.drop<20||(/missed/.test(x.note)&&x.drop<40)))return"Miss";return x.drop<10?"Inaccuracy":x.drop<20?"Mistake":"Blunder"}
 const clampEv=v=>Math.max(-1500,Math.min(1500,v));
 function rvRating(side){if(hist.ratings&&hist.ratings[side])return hist.ratings[side];return mode==="bot"&&side==="b"&&persona?persona.elo:(+S.rating||1000)}
 function fin(h,i,raw){const e=h[i],r=rvRating(e.side),wp=c=>100/(1+Math.exp(-0.00368208*Math.max(-1500,Math.min(1500,c)))),wr=c=>winPct(c,r),drop=Math.max(0,wp(raw.mb)-wp(raw.ma)),gap=raw.sec==null?0:Math.max(0,wp(raw.mb)-wp(raw.sec)),loss=Math.min(1500,Math.max(0,raw.mb-raw.ma));
-const cls=classify(h,i,{isBest:raw.isBest,drop,gap,sac:raw.sacV>0,wpA:wp(raw.ma),wpB:wp(raw.mb),wpS:raw.sec==null?null:wp(raw.sec),note:raw.note,recap:raw.recap}),top=cls==="Brilliant"||cls==="Great"||cls==="Book";
+const cls=classify(h,i,{forced:raw.forced,isBest:raw.isBest,drop,gap,sac:raw.sacV>0,wpA:wp(raw.ma),wpB:wp(raw.mb),wpS:raw.sec==null?null:wp(raw.sec),note:raw.note,recap:raw.recap}),top=cls==="Brilliant"||cls==="Great"||cls==="Book";
 let why="";if(cls!=="Brilliant"&&cls!=="Book"&&raw.sacV>=100){const thr=r<1200?150:r<1600?200:r<2000?250:300,near=raw.isBest||drop<=2;
 if(!near)why="it isn’t the engine’s best or nearly best move";else if(raw.sacV<thr)why="the material given up (about "+(raw.sacV/100).toFixed(1)+" pawns) is below the "+(thr/100).toFixed(1)+"-pawn minimum for a rating of "+r;else if(wp(raw.ma)<42)why="you end up in a worse position";else if(raw.sec!=null&&wp(raw.sec)>90)why="you were completely winning anyway: the next-best move wins too"}
-return{loss:top?0:loss,cls,drop,acc:top?100:Math.max(0,Math.min(100,103.1668*Math.exp(-0.04354*drop)-3.1669)),best:raw.best||"",bmv:raw.bmv||null,evW:raw.evW,mate:raw.mate||0,note:raw.note||"",why,raw}}
+return{forced:!!raw.forced,wb:wp(raw.mb),loss:top?0:loss,cls,drop,acc:top?100:Math.max(0,Math.min(100,103.1668*Math.exp(-0.04354*drop)-3.1669)),best:raw.best||"",bmv:raw.bmv||null,evW:raw.evW,mate:raw.mate||0,note:raw.note||"",why,raw}}
 function analyzePly(i){const e=hist[i],bef=i?hist[i-1].b:hist0,col=e.side,ev0=ev(bef,col),ev1=ev(e.b,col),evAfter=clampEv(qs(e.b,"w",-1e9,1e9,2));if(e.kind==="special")return{sp:1,swing:ev1-ev0,evW:evAfter};
 const ms=legal(bef,col),want=ms.find(x=>[0,1,2,3,5].every(k=>x[k]===e.m[k]));if(!want)return{sp:1,swing:ev1-ev0,evW:evAfter};
 let as,bs,bm=want,sec=null;const sc=m=>{const a2=doM(bef,m),rs=legal(a2,opp(col));if(!rs.length)return chk(a2,opp(col))?1e5:0;if(rs.some(r=>{const a3=doM(a2,r);return chk(a3,col)&&!legal(a3,col).length}))return-1e5;return-ns(a2,opp(col),1,-1e9,1e9)};
@@ -4863,7 +4865,7 @@ let rtry=null;
 function rvDraw(){const b=rtry?rtry.b:(ri?hist[ri-1].b:hist0),fl=rvFlip,g=$("#rb"),e=rtry?null:(ri?hist[ri-1]:null),nm=(over&&lastNames)||rvSides();g.innerHTML="";let dest=null;
 for(let i=0;i<64;i++){const r=fl?7-(i>>3):i>>3,c=fl?7-(i&7):i&7,p=b[r][c],d=document.createElement("div");d.className="sq "+((r+c)%2?"dk":"lt");
 if(e&&((e.m[0]===r&&e.m[1]===c)||(e.m[2]===r&&e.m[3]===c)))d.classList.add(e.kind==="special"?"spc":"last");
-if(p){if(FAIRY[p[1]])d.appendChild(fairyIcon(p));else d.textContent=G[p[1]];d.classList.add(p[0])}if(e&&e.m[2]===r&&e.m[3]===c)dest=d;if(rtry){if(rtry.sel&&rtry.sel[0]===r&&rtry.sel[1]===c)d.classList.add("last");d.onclick=()=>rtrySq(r,c)}g.append(d)}
+if(p){if(FAIRY[p[1]])d.appendChild(fairyIcon(p));else d.textContent=G[p[1]];d.classList.add(p[0])}if(e&&e.m[2]===r&&e.m[3]===c)dest=d;if(e&&e.a&&e.a.forced&&e.m[2]===r&&e.m[3]===c)d.dataset.forced="1";if(rtry){if(rtry.sel&&rtry.sel[0]===r&&rtry.sel[1]===c)d.classList.add("last");d.onclick=()=>rtrySq(r,c)}g.append(d)}
 if(e&&dest){const k=kOf(e);if(k)dest.append(ico(k,"bdg"))}
 const svg=$("#rba");svg.innerHTML="";if(e&&e.a&&e.a.bmv&&(e.a.loss>50||e.a.cls==="Miss")){const m=e.a.bmv,pt=(r,c)=>[(fl?7-c:c)+.5,(fl?7-r:r)+.5],[x1,y1]=pt(m[0],m[1]),[x2,y2]=pt(m[2],m[3]),dx=x2-x1,dy=y2-y1,L=Math.hypot(dx,dy)||1,ux=dx/L,uy=dy/L,hx=x2-ux*.32,hy=y2-uy*.32;
 svg.innerHTML=`<line x1="${x1}" y1="${y1}" x2="${hx}" y2="${hy}" stroke="#81b64c" stroke-opacity=".85" stroke-width=".17" stroke-linecap="round"/><polygon points="${x2},${y2} ${hx-uy*.2},${hy+ux*.2} ${hx+uy*.2},${hy-ux*.2}" fill="#81b64c" fill-opacity=".85"/>`}
@@ -4890,9 +4892,10 @@ function feedPost(h){if(!(nameOk&&S.nick&&fbOn())||!h)return;const names=lastNam
  h.forEach((e,k)=>{if(!e.a||e.a.cls!=="Brilliant"||names[e.side]!==S.nick)return;const key=gid+"#"+k;if(sent.includes(key))return;sent.push(key);changed=true;
   DBN.fs.collection("feed").doc(key.replace(/[^A-Za-z0-9_-]/g,"_")).set({n:String(S.nick).slice(0,16),country:S.country||"",move:String(e.text||""),game:modeName(mode)+" · "+(names.w||"")+" vs "+(names.b||""),t:Date.now(),takes:0}).catch(()=>{})});
  if(changed)try{localStorage.setItem("cc_feedsent",JSON.stringify(sent.slice(-400)))}catch(e){}}
+function caps2Acc(L){if(!L.length)return 0;let sw=0,swa=0,inv=0;L.forEach(m=>{const w=m.forced?0.05:Math.max(0.1,1-Math.abs(m.wb-50)/50);sw+=w;swa+=w*m.acc;inv+=1/(m.acc+1)});const wm=sw?swa/sw:0;const hm=L.length/inv-1;return Math.round(((wm+hm)/2)*10)/10}
 function rvSummary(){feedPost(hist);const nm=(over&&lastNames)||rvSides(),acc=$("#rvacc"),tb=$("#rvsum");acc.innerHTML="";tb.innerHTML="";const cnt={w:{},b:{}};let any=false;
-for(const c of["w","b"]){let loss=0,n=0,accS=0;hist.forEach(e=>{if(e.side!==c||!e.a)return;const k=kOf(e);cnt[c][k]=(cnt[c][k]||0)+1;if(k==="Special"){any=true;return}loss+=e.a.acc!==undefined?100*Math.exp(0):e.a.loss;n++;if(e.a.acc!==undefined)accS+=e.a.acc;else accS+=100*Math.exp(-e.a.loss/200)});
-const d=document.createElement("div");d.className="accc";const s=document.createElement("small");s.textContent=nm[c]+" ("+SIDE(c)+")";const b=document.createElement("b");b.textContent=n?Math.round(accS/n)+"%":"–";d.append(s,b);acc.append(d)}
+for(const c of["w","b"]){let n=0;const L=[];hist.forEach(e=>{if(e.side!==c||!e.a)return;const k=kOf(e);cnt[c][k]=(cnt[c][k]||0)+1;if(k==="Special"){any=true;return}L.push({acc:e.a.acc!==undefined?e.a.acc:100*Math.exp(-e.a.loss/200),wb:e.a.wb!==undefined?e.a.wb:50,forced:!!e.a.forced});n++});const gAcc=caps2Acc(L);
+const d=document.createElement("div");d.className="accc";const s=document.createElement("small");s.textContent=nm[c]+" ("+SIDE(c)+")";const b=document.createElement("b");b.textContent=n?gAcc.toFixed(1)+"%":"–";d.append(s,b);acc.append(d)}
 const cell=(t,c)=>{const e=document.createElement("div");e.className=c||"";e.textContent=t;return e};tb.append(cell("","l"),cell("White","h"),cell("Black","h"));
 [...CLSN,"Special"].forEach(k=>{const tot=(cnt.w[k]||0)+(cnt.b[k]||0);if(k==="Special"?!any:(!tot&&!CLSB.includes(k)))return;const l=document.createElement("div");l.className="l";l.append(ico(k));const t=document.createElement("span");t.textContent=k;l.append(t);tb.append(l,cell(cnt.w[k]||0,"v"),cell(cnt.b[k]||0,"v"))})}
 function rvGo(k){rtry=null;ri=Math.max(0,Math.min(hist.length,k));rvDraw();rvCoach();rtryAdd();rvGraph();[...document.querySelectorAll("#rvmoves .mc")].forEach(c=>c.classList.toggle("cur",+c.dataset.i===ri-1));const c=document.querySelector("#rvmoves .mc.cur");if(c){const L=$("#rvmoves");L.scrollTop=c.offsetTop-L.clientHeight/2+c.clientHeight/2}$("#rv0").disabled=$("#rv1").disabled=ri===0;$("#rv2").disabled=$("#rv3").disabled=ri===hist.length}
@@ -4959,7 +4962,7 @@ const stmB=i?opp(h[i-1].side):"w";if(!A||!Z||stmB!==col){e.a=analyzePly(i);retur
 const mb=sfScore(A),ma=-sfScore(Z),c960=is960(bef),played=uciOf(bef,e.m,c960),isBest=!!A.best&&A.best===played,prev=i?h[i-1]:null,recap=!!(prev&&prev.tags.includes("capture")&&isCap(bef,e.m)&&prev.m[2]===e.m[2]&&prev.m[3]===e.m[3]);
 const note=ma<=-9000&&mb>-9000?"allows checkmate":mb>=9000&&ma<9000?"missed a forced checkmate":"";
 let bmv=null,best="";if(!isBest&&A.best){const m=uciMove(A.best),lm=legal(bef,col).find(x=>x[0]===m[0]&&x[1]===m[1]&&(x[5]!==undefined?(c960?x[5]===m[3]:x[3]===m[3]):x[2]===m[2]&&x[3]===m[3]));if(lm){bmv=lm;best=sanBase(bef,lm)}}
-e.a=fin(h,i,{mb,ma,sec:A.second?sfScore(A.second):null,isBest,sacV:sacSee(bef,e),note,recap,best,bmv,evW:clampEv(wpers(Z,opp(col))),mate:Z.kind==="mate"?(opp(col)==="w"?Z.v:-Z.v):0})}
+e.a=fin(h,i,{mb,ma,sec:A.second?sfScore(A.second):null,isBest,forced:legal(bef,col).length===1,sacV:sacSee(bef,e),note,recap,best,bmv,evW:clampEv(wpers(Z,opp(col))),mate:Z.kind==="mate"?(opp(col)==="w"?Z.v:-Z.v):0})}
 async function sfRun(tok,h){const prog=$("#rvprog"),n=h.length,pa=new Array(n+1).fill(null);
 for(let k=0;k<=n;k++){if(tok!==rvTok||h!==hist)return"abort";const b=k?h[k-1].b:hist0,stm=k?opp(h[k-1].side):"w";
 if(okPos(b,stm)){try{pa[k]=await sfGo(fenOf(b,stm,Math.floor(k/2)+1),sfMsV(),is960(b))}catch(e){if(!/timeout/.test(e.message))throw e}}
