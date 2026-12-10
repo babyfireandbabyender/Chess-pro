@@ -28,6 +28,10 @@ if (typeof window === 'undefined') {
             event.respondWith(sfJoin(jm[1] + jm[2] + "/", jm[2] === "engine19" ? "stockfish-19-single" : "stockfish-18"));
             return;
         }
+        if (r.url.indexOf("cdn.jsdelivr.net/npm/stockfish@") > -1 && r.url.endsWith(".wasm")) {
+            event.respondWith(caches.open("sf-mt-wasm").then((cache) => cache.match(r.url)).then((hit) => hit || fetch(r)));
+            return;
+        }
         if (r.cache === "only-if-cached" && r.mode !== "same-origin") {
             return;
         }
