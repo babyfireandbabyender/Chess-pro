@@ -4841,7 +4841,7 @@ const VV={P:100,N:320,B:330,R:500,Q:900,K:10000,A:650,C:820,M:1250,W:200,F:120,L
 function seeSq(b,col,r,c){const v=b[r][c];if(!v)return 0;const caps=legal(b,col).filter(m=>m[2]===r&&m[3]===c).sort((x,y)=>VV[b[x[0]][x[1]][1]]-VV[b[y[0]][y[1]][1]]);if(!caps.length)return 0;return Math.max(0,VV[v[1]]-seeSq(doM(b,caps[0]),opp(col),r,c))}
 function sacSee(bef,e){const col=e.side,them=opp(col);let a=0,b0=0;for(let r=0;r<8;r++)for(let c=0;c<8;c++){const p=e.b[r][c];if(p&&p[0]===col&&p[1]!=="K"&&p[1]!=="P")a=Math.max(a,seeSq(e.b,them,r,c));const q=bef[r][c];if(q&&q[0]===col&&q[1]!=="K"&&q[1]!=="P")b0=Math.max(b0,seeSq(bef,them,r,c))}
 const got=e.m[5]===undefined&&bef[e.m[2]][e.m[3]]?V[bef[e.m[2]][e.m[3]][1]]:0;const mp=e.b[e.m[2]][e.m[3]];const hanging=mp&&mp[0]===col&&mp[1]!=="P"&&seeSq(e.b,them,e.m[2],e.m[3])>0?Math.max(0,V[mp[1]]-got):0;return Math.max(0,a-b0-got,hanging)}
-function classify(h,i,x){const e=h[i];if(e.book)return"Book";if(x.forced)return"Best";const prev=i?h[i-1]:null,prevErr=prev&&prev.kind==="normal"&&prev.a&&prev.a.drop>=10,top=x.isBest||x.drop<=2;
+function classify(h,i,x){const e=h[i];if(e.book&&!((x.isBest||x.drop<=2)&&x.sac))return"Book";if(x.forced)return"Best";const prev=i?h[i-1]:null,prevErr=prev&&prev.kind==="normal"&&prev.a&&prev.a.drop>=10,top=x.isBest||x.drop<=2;
 if(top&&x.sac&&x.wpA>=45&&x.wpB<85)return"Brilliant";if(top&&x.wpB<90&&x.gap>=15)return"Great";if(x.isBest||x.drop<=0)return"Best";if(x.drop<=2)return"Excellent";if(x.drop<5)return"Good";
 if(prevErr&&(x.drop<20||(/missed/.test(x.note)&&x.drop<40)))return"Miss";return x.drop<10?"Inaccuracy":x.drop<20?"Mistake":"Blunder"}
 const clampEv=v=>Math.max(-1500,Math.min(1500,v));
