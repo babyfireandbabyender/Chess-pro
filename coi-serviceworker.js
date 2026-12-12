@@ -23,9 +23,10 @@ if (typeof window === 'undefined') {
 
     self.addEventListener("fetch", function (event) {
         const r = event.request;
-        const jm = new URL(r.url).pathname.match(/^(.*\/)(engine18|engine19)\/[^/]+\.wasm$/);
+        const jm = new URL(r.url).pathname.match(/^(.*\/)(engine18|engine19|engine-mt18|engine-mt19)\/[^/]+\.wasm$/);
         if (jm) {
-            event.respondWith(sfJoin(jm[1] + jm[2] + "/", jm[2] === "engine19" ? "stockfish-19-single" : "stockfish-18"));
+            const jbase = {"engine19": "stockfish-19-single", "engine18": "stockfish-18", "engine-mt19": "stockfish-19-mt", "engine-mt18": "stockfish-18-mt"}[jm[2]];
+            event.respondWith(sfJoin(jm[1] + jm[2] + "/", jbase));
             return;
         }
         if (r.url.indexOf("cdn.jsdelivr.net/npm/stockfish@") > -1 && r.url.endsWith(".wasm")) {
