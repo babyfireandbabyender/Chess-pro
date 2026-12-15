@@ -1,0 +1,3536 @@
+{
+  "version": 2,
+  "count": 235,
+  "bots": [
+    {
+      "id": "vorion",
+      "name": "Vorion",
+      "tagline": "Loves a good tactic.",
+      "opening": "any",
+      "elo": 1250,
+      "depth": 2,
+      "noise": 45,
+      "style": {
+        "attack": 0.48,
+        "safety": 0.54,
+        "centre": 0.38,
+        "material": 1
+      }
+    },
+    {
+      "id": "kelven",
+      "name": "Kelven",
+      "tagline": "Lives on the queenside.",
+      "opening": "any",
+      "elo": 1250,
+      "depth": 2,
+      "noise": 45,
+      "style": {
+        "attack": 0.48,
+        "safety": 0.54,
+        "centre": 0.38,
+        "material": 1
+      }
+    },
+    {
+      "id": "voreth",
+      "name": "Voreth",
+      "tagline": "Plays at a steady, dynamic pace.",
+      "opening": "any",
+      "elo": 1250,
+      "depth": 2,
+      "noise": 45,
+      "style": {
+        "attack": 0.48,
+        "safety": 0.54,
+        "centre": 0.38,
+        "material": 1
+      }
+    },
+    {
+      "id": "ikong",
+      "name": "Ikong",
+      "tagline": "Fortune favors the lucky.",
+      "opening": "any",
+      "elo": 1250,
+      "depth": 2,
+      "noise": 45,
+      "style": {
+        "attack": 0.48,
+        "safety": 0.54,
+        "centre": 0.38,
+        "material": 1
+      }
+    },
+    {
+      "id": "oskith",
+      "name": "Oskith",
+      "tagline": "Checks the king’s safety twice.",
+      "opening": "any",
+      "elo": 1250,
+      "depth": 2,
+      "noise": 45,
+      "style": {
+        "attack": 0.48,
+        "safety": 0.54,
+        "centre": 0.38,
+        "material": 1
+      }
+    },
+    {
+      "id": "isseth",
+      "name": "Isseth",
+      "tagline": "Learned the rules yesterday.",
+      "opening": "any",
+      "elo": 400,
+      "depth": 1,
+      "noise": 170,
+      "style": {
+        "attack": 0.2,
+        "safety": 0.3,
+        "centre": 0.1,
+        "material": 1
+      }
+    },
+    {
+      "id": "calow",
+      "name": "Calow",
+      "tagline": "Every pawn goes forward. Every single one.",
+      "opening": "any",
+      "elo": 500,
+      "depth": 1,
+      "noise": 130,
+      "style": {
+        "attack": 0.23,
+        "safety": 0.33,
+        "centre": 0.13,
+        "material": 1
+      }
+    },
+    {
+      "id": "brenninn",
+      "name": "Brenninn",
+      "tagline": "Wakes up occasionally to take a piece.",
+      "opening": "any",
+      "elo": 300,
+      "depth": 1,
+      "noise": 210,
+      "style": {
+        "attack": 0.2,
+        "safety": 0.3,
+        "centre": 0.1,
+        "material": 1
+      }
+    },
+    {
+      "id": "harros",
+      "name": "Harros",
+      "tagline": "Beats you at cards and chess. Mostly cards.",
+      "opening": "any",
+      "elo": 650,
+      "depth": 1,
+      "noise": 100,
+      "style": {
+        "attack": 0.28,
+        "safety": 0.37,
+        "centre": 0.18,
+        "material": 1
+      }
+    },
+    {
+      "id": "brenneth",
+      "name": "Brenneth",
+      "tagline": "Hops around like it’s a trampoline park.",
+      "opening": "any",
+      "elo": 800,
+      "depth": 2,
+      "noise": 100,
+      "style": {
+        "attack": 0.33,
+        "safety": 0.41,
+        "centre": 0.23,
+        "material": 1
+      }
+    },
+    {
+      "id": "xanulon",
+      "name": "Xanulon",
+      "tagline": "Lives on the diagonals. Pays no rent.",
+      "opening": "any",
+      "elo": 1000,
+      "depth": 2,
+      "noise": 75,
+      "style": {
+        "attack": 0.4,
+        "safety": 0.47,
+        "centre": 0.3,
+        "material": 1
+      }
+    },
+    {
+      "id": "thalul",
+      "name": "Thalul",
+      "tagline": "Always wants the rooks to do something.",
+      "opening": "any",
+      "elo": 1100,
+      "depth": 2,
+      "noise": 65,
+      "style": {
+        "attack": 0.43,
+        "safety": 0.5,
+        "centre": 0.33,
+        "material": 1
+      }
+    },
+    {
+      "id": "kordor",
+      "name": "Kordor",
+      "tagline": "Patient, sneaky, slightly smug.",
+      "opening": "any",
+      "elo": 1300,
+      "depth": 2,
+      "noise": 50,
+      "style": {
+        "attack": 0.5,
+        "safety": 0.56,
+        "centre": 0.4,
+        "material": 1
+      }
+    },
+    {
+      "id": "oruax",
+      "name": "Oruax",
+      "tagline": "Sacrifices everything, then takes it back.",
+      "opening": "any",
+      "elo": 1150,
+      "depth": 2,
+      "noise": 40,
+      "style": {
+        "attack": 0.45,
+        "safety": 0.51,
+        "centre": 0.35,
+        "material": 1
+      }
+    },
+    {
+      "id": "nevima",
+      "name": "Nevima",
+      "tagline": "Loves it when you have no good moves.",
+      "opening": "any",
+      "elo": 1450,
+      "depth": 2,
+      "noise": 30,
+      "style": {
+        "attack": 0.55,
+        "safety": 0.6,
+        "centre": 0.45,
+        "material": 1
+      }
+    },
+    {
+      "id": "quarven",
+      "name": "Quarven",
+      "tagline": "Moves fast and doesn’t look back.",
+      "opening": "any",
+      "elo": 1500,
+      "depth": 2,
+      "noise": 25,
+      "style": {
+        "attack": 0.57,
+        "safety": 0.61,
+        "centre": 0.47,
+        "material": 1
+      }
+    },
+    {
+      "id": "quarmir",
+      "name": "Quarmir",
+      "tagline": "Explains the rules, then explains them again.",
+      "opening": "any",
+      "elo": 1550,
+      "depth": 3,
+      "noise": 70,
+      "style": {
+        "attack": 0.58,
+        "safety": 0.63,
+        "centre": 0.48,
+        "material": 1
+      }
+    },
+    {
+      "id": "dorrul",
+      "name": "Dorrul",
+      "tagline": "Counterattacks from the first move.",
+      "opening": "any",
+      "elo": 1650,
+      "depth": 3,
+      "noise": 50,
+      "style": {
+        "attack": 0.62,
+        "safety": 0.66,
+        "centre": 0.52,
+        "material": 1
+      }
+    },
+    {
+      "id": "wexima",
+      "name": "Wexima",
+      "tagline": "Shuffled boards are her happy place.",
+      "opening": "any",
+      "elo": 1750,
+      "depth": 3,
+      "noise": 35,
+      "style": {
+        "attack": 0.65,
+        "safety": 0.69,
+        "centre": 0.55,
+        "material": 1
+      }
+    },
+    {
+      "id": "dorrven",
+      "name": "Dorrven",
+      "tagline": "Sacrifices first, asks questions never.",
+      "opening": "any",
+      "elo": 1850,
+      "depth": 3,
+      "noise": 25,
+      "style": {
+        "attack": 0.68,
+        "safety": 0.71,
+        "centre": 0.58,
+        "material": 1
+      }
+    },
+    {
+      "id": "talek",
+      "name": "Talek",
+      "tagline": "Solid as a wall. Never smiles.",
+      "opening": "any",
+      "elo": 1800,
+      "depth": 3,
+      "noise": 15,
+      "style": {
+        "attack": 0.67,
+        "safety": 0.7,
+        "centre": 0.57,
+        "material": 1
+      }
+    },
+    {
+      "id": "lumeth",
+      "name": "Lumeth",
+      "tagline": "Thinks three moves ahead.",
+      "opening": "any",
+      "elo": 2000,
+      "depth": 3,
+      "noise": 8,
+      "style": {
+        "attack": 0.73,
+        "safety": 0.76,
+        "centre": 0.63,
+        "material": 1
+      }
+    },
+    {
+      "id": "rhyven",
+      "name": "Rhyven",
+      "tagline": "Always announces mate in two. Sometimes right.",
+      "opening": "any",
+      "elo": 2050,
+      "depth": 3,
+      "noise": 5,
+      "style": {
+        "attack": 0.75,
+        "safety": 0.77,
+        "centre": 0.65,
+        "material": 1
+      }
+    },
+    {
+      "id": "halash",
+      "name": "Halash",
+      "tagline": "Calm, precise, and quietly terrifying.",
+      "opening": "any",
+      "elo": 2200,
+      "depth": 4,
+      "noise": 10,
+      "style": {
+        "attack": 0.8,
+        "safety": 0.81,
+        "centre": 0.7,
+        "material": 1
+      },
+      "time": 1200
+    },
+    {
+      "id": "gorash",
+      "name": "Gorash",
+      "tagline": "Plays by the book. Every book.",
+      "opening": "any",
+      "elo": 1900,
+      "depth": 3,
+      "noise": 20,
+      "style": {
+        "attack": 0.7,
+        "safety": 0.73,
+        "centre": 0.6,
+        "material": 1
+      }
+    },
+    {
+      "id": "vorash",
+      "name": "Vorash",
+      "tagline": "Copies your style, then improves it.",
+      "opening": "any",
+      "elo": 1350,
+      "depth": 2,
+      "noise": 40,
+      "style": {
+        "attack": 0.52,
+        "safety": 0.57,
+        "centre": 0.42,
+        "material": 1
+      }
+    },
+    {
+      "id": "issvek",
+      "name": "Issvek",
+      "tagline": "Wins races you didn’t know you were in.",
+      "opening": "any",
+      "elo": 950,
+      "depth": 2,
+      "noise": 55,
+      "style": {
+        "attack": 0.38,
+        "safety": 0.46,
+        "centre": 0.28,
+        "material": 1
+      }
+    },
+    {
+      "id": "zimima",
+      "name": "Zimima",
+      "tagline": "A Stockfish look-alike: deep search, no tricks.",
+      "opening": "any",
+      "elo": 2500,
+      "depth": 6,
+      "noise": 0,
+      "style": {
+        "attack": 0.9,
+        "safety": 0.9,
+        "centre": 0.8,
+        "material": 1
+      },
+      "time": 2000
+    },
+    {
+      "id": "mazeth",
+      "name": "Mazeth",
+      "tagline": "Rises from the deep to crush your pawns.",
+      "opening": "any",
+      "elo": 2350,
+      "depth": 5,
+      "noise": 5,
+      "style": {
+        "attack": 0.85,
+        "safety": 0.86,
+        "centre": 0.75,
+        "material": 1
+      },
+      "time": 1500
+    },
+    {
+      "id": "oraul",
+      "name": "Oraul",
+      "tagline": "Learning one move at a time.",
+      "opening": "any",
+      "elo": 350,
+      "depth": 1,
+      "noise": 260,
+      "style": {
+        "attack": 0.2,
+        "safety": 0.3,
+        "centre": 0.1,
+        "material": 1
+      }
+    },
+    {
+      "id": "issong",
+      "name": "Issong",
+      "tagline": "Chases you around the board.",
+      "opening": "any",
+      "elo": 480,
+      "depth": 1,
+      "noise": 190,
+      "style": {
+        "attack": 0.23,
+        "safety": 0.32,
+        "centre": 0.13,
+        "material": 1
+      }
+    },
+    {
+      "id": "eldmir",
+      "name": "Eldmir",
+      "tagline": "Sees diagonals everywhere.",
+      "opening": "any",
+      "elo": 620,
+      "depth": 1,
+      "noise": 150,
+      "style": {
+        "attack": 0.27,
+        "safety": 0.36,
+        "centre": 0.17,
+        "material": 1
+      }
+    },
+    {
+      "id": "halul",
+      "name": "Halul",
+      "tagline": "Sticks to straight lines.",
+      "opening": "any",
+      "elo": 720,
+      "depth": 1,
+      "noise": 120,
+      "style": {
+        "attack": 0.31,
+        "safety": 0.39,
+        "centre": 0.21,
+        "material": 1
+      }
+    },
+    {
+      "id": "uveleth",
+      "name": "Uveleth",
+      "tagline": "Wants to be a queen someday.",
+      "opening": "any",
+      "elo": 780,
+      "depth": 1,
+      "noise": 100,
+      "style": {
+        "attack": 0.33,
+        "safety": 0.41,
+        "centre": 0.23,
+        "material": 1
+      }
+    },
+    {
+      "id": "rhoinn",
+      "name": "Rhoinn",
+      "tagline": "Castles early, sometimes too early.",
+      "opening": "any",
+      "elo": 860,
+      "depth": 1,
+      "noise": 80,
+      "style": {
+        "attack": 0.35,
+        "safety": 0.43,
+        "centre": 0.25,
+        "material": 1
+      }
+    },
+    {
+      "id": "xanven",
+      "name": "Xanven",
+      "tagline": "Thinks slowly, plays calmly.",
+      "opening": "any",
+      "elo": 940,
+      "depth": 2,
+      "noise": 160,
+      "style": {
+        "attack": 0.38,
+        "safety": 0.45,
+        "centre": 0.28,
+        "material": 1
+      }
+    },
+    {
+      "id": "eldyr",
+      "name": "Eldyr",
+      "tagline": "Finds forks, misses everything else.",
+      "opening": "any",
+      "elo": 1050,
+      "depth": 2,
+      "noise": 110,
+      "style": {
+        "attack": 0.42,
+        "safety": 0.49,
+        "centre": 0.32,
+        "material": 1
+      }
+    },
+    {
+      "id": "frixard",
+      "name": "Frixard",
+      "tagline": "Leaves pieces where they can be taken.",
+      "opening": "any",
+      "elo": 1020,
+      "depth": 2,
+      "noise": 200,
+      "style": {
+        "attack": 0.41,
+        "safety": 0.48,
+        "centre": 0.31,
+        "material": 1
+      }
+    },
+    {
+      "id": "zimek",
+      "name": "Zimek",
+      "tagline": "Knows ten opening lines by heart.",
+      "opening": "any",
+      "elo": 1220,
+      "depth": 2,
+      "noise": 60,
+      "style": {
+        "attack": 0.47,
+        "safety": 0.53,
+        "centre": 0.37,
+        "material": 1
+      }
+    },
+    {
+      "id": "orudor",
+      "name": "Orudor",
+      "tagline": "Waits patiently for the endgame.",
+      "opening": "any",
+      "elo": 1180,
+      "depth": 2,
+      "noise": 70,
+      "style": {
+        "attack": 0.46,
+        "safety": 0.52,
+        "centre": 0.36,
+        "material": 1
+      }
+    },
+    {
+      "id": "thalith",
+      "name": "Thalith",
+      "tagline": "Plays the Sicilian with confidence.",
+      "opening": "any",
+      "elo": 1280,
+      "depth": 2,
+      "noise": 55,
+      "style": {
+        "attack": 0.49,
+        "safety": 0.55,
+        "centre": 0.39,
+        "material": 1
+      }
+    },
+    {
+      "id": "saryr",
+      "name": "Saryr",
+      "tagline": "Counts every line twice.",
+      "opening": "any",
+      "elo": 1340,
+      "depth": 2,
+      "noise": 30,
+      "style": {
+        "attack": 0.51,
+        "safety": 0.57,
+        "centre": 0.41,
+        "material": 1
+      }
+    },
+    {
+      "id": "pellinn",
+      "name": "Pellinn",
+      "tagline": "Quick decisions, quicker moves.",
+      "opening": "any",
+      "elo": 1890,
+      "depth": 2,
+      "noise": 40,
+      "style": {
+        "attack": 0.7,
+        "safety": 0.73,
+        "centre": 0.6,
+        "material": 1
+      }
+    },
+    {
+      "id": "tormir",
+      "name": "Tormir",
+      "tagline": "Gives up material for a plan.",
+      "opening": "any",
+      "elo": 1480,
+      "depth": 3,
+      "noise": 45,
+      "style": {
+        "attack": 0.56,
+        "safety": 0.61,
+        "centre": 0.46,
+        "material": 1
+      }
+    },
+    {
+      "id": "rhoven",
+      "name": "Rhoven",
+      "tagline": "Offers pawns like candy.",
+      "opening": "any",
+      "elo": 1760,
+      "depth": 3,
+      "noise": 35,
+      "style": {
+        "attack": 0.65,
+        "safety": 0.69,
+        "centre": 0.55,
+        "material": 1
+      }
+    },
+    {
+      "id": "frixow",
+      "name": "Frixow",
+      "tagline": "Improves quietly, then strikes.",
+      "opening": "any",
+      "elo": 1560,
+      "depth": 3,
+      "noise": 25,
+      "style": {
+        "attack": 0.59,
+        "safety": 0.63,
+        "centre": 0.49,
+        "material": 1
+      }
+    },
+    {
+      "id": "mirul",
+      "name": "Mirul",
+      "tagline": "Builds walls nobody can break.",
+      "opening": "any",
+      "elo": 1620,
+      "depth": 3,
+      "noise": 12,
+      "style": {
+        "attack": 0.61,
+        "safety": 0.65,
+        "centre": 0.51,
+        "material": 1
+      }
+    },
+    {
+      "id": "sareth",
+      "name": "Sareth",
+      "tagline": "Loves the king hunt.",
+      "opening": "any",
+      "elo": 1700,
+      "depth": 3,
+      "noise": 18,
+      "style": {
+        "attack": 0.63,
+        "safety": 0.67,
+        "centre": 0.53,
+        "material": 1
+      }
+    },
+    {
+      "id": "brennulon",
+      "name": "Brennulon",
+      "tagline": "Pins everything in sight.",
+      "opening": "any",
+      "elo": 1820,
+      "depth": 3,
+      "noise": 22,
+      "style": {
+        "attack": 0.67,
+        "safety": 0.71,
+        "centre": 0.57,
+        "material": 1
+      }
+    },
+    {
+      "id": "lumax",
+      "name": "Lumax",
+      "tagline": "Storms the board in a flash.",
+      "opening": "any",
+      "elo": 1990,
+      "depth": 3,
+      "noise": 28,
+      "style": {
+        "attack": 0.73,
+        "safety": 0.75,
+        "centre": 0.63,
+        "material": 1
+      }
+    },
+    {
+      "id": "bexvek",
+      "name": "Bexvek",
+      "tagline": "Eight arms of tactics.",
+      "opening": "any",
+      "elo": 1960,
+      "depth": 4,
+      "noise": 30,
+      "style": {
+        "attack": 0.72,
+        "safety": 0.75,
+        "centre": 0.62,
+        "material": 1
+      }
+    },
+    {
+      "id": "wynmir",
+      "name": "Wynmir",
+      "tagline": "Has a plan for every move.",
+      "opening": "any",
+      "elo": 2050,
+      "depth": 4,
+      "noise": 6,
+      "style": {
+        "attack": 0.75,
+        "safety": 0.77,
+        "centre": 0.65,
+        "material": 1
+      }
+    },
+    {
+      "id": "zimion",
+      "name": "Zimion",
+      "tagline": "Plays like a machine, looks like a human.",
+      "opening": "any",
+      "elo": 2150,
+      "depth": 4,
+      "noise": 4,
+      "style": {
+        "attack": 0.78,
+        "safety": 0.8,
+        "centre": 0.68,
+        "material": 1
+      }
+    },
+    {
+      "id": "nyxven",
+      "name": "Nyxven",
+      "tagline": "Old-school grandmaster style.",
+      "opening": "any",
+      "elo": 2250,
+      "depth": 4,
+      "noise": 3,
+      "style": {
+        "attack": 0.82,
+        "safety": 0.83,
+        "centre": 0.72,
+        "material": 1
+      }
+    },
+    {
+      "id": "feyven",
+      "name": "Feyven",
+      "tagline": "Converts every endgame.",
+      "opening": "any",
+      "elo": 2300,
+      "depth": 5,
+      "noise": 2,
+      "style": {
+        "attack": 0.83,
+        "safety": 0.84,
+        "centre": 0.73,
+        "material": 1
+      }
+    },
+    {
+      "id": "brennow",
+      "name": "Brennow",
+      "tagline": "Never misses a forced mate.",
+      "opening": "any",
+      "elo": 2400,
+      "depth": 5,
+      "noise": 1,
+      "style": {
+        "attack": 0.87,
+        "safety": 0.87,
+        "centre": 0.77,
+        "material": 1
+      }
+    },
+    {
+      "id": "torash",
+      "name": "Torash",
+      "tagline": "Consistent, precise and dangerous.",
+      "opening": "any",
+      "elo": 2450,
+      "depth": 5,
+      "noise": 1,
+      "style": {
+        "attack": 0.88,
+        "safety": 0.89,
+        "centre": 0.78,
+        "material": 1
+      }
+    },
+    {
+      "id": "mirvek",
+      "name": "Mirvek",
+      "tagline": "Rarely makes a mistake.",
+      "opening": "any",
+      "elo": 2550,
+      "depth": 6,
+      "noise": 0,
+      "style": {
+        "attack": 0.9,
+        "safety": 0.9,
+        "centre": 0.8,
+        "material": 1
+      }
+    },
+    {
+      "id": "quarow",
+      "name": "Quarow",
+      "tagline": "Deep search, fair play.",
+      "opening": "any",
+      "elo": 2600,
+      "depth": 6,
+      "noise": 0,
+      "style": {
+        "attack": 0.9,
+        "safety": 0.9,
+        "centre": 0.8,
+        "material": 1
+      },
+      "time": 2000
+    },
+    {
+      "id": "lorrard",
+      "name": "Lorrard",
+      "tagline": "Takes a long time, rarely hurries.",
+      "opening": "any",
+      "elo": 260,
+      "depth": 1,
+      "noise": 300,
+      "style": {
+        "attack": 0.2,
+        "safety": 0.3,
+        "centre": 0.1,
+        "material": 1
+      }
+    },
+    {
+      "id": "ikow",
+      "name": "Ikow",
+      "tagline": "Presses buttons and hopes for the best.",
+      "opening": "any",
+      "elo": 300,
+      "depth": 1,
+      "noise": 280,
+      "style": {
+        "attack": 0.2,
+        "safety": 0.3,
+        "centre": 0.1,
+        "material": 1
+      }
+    },
+    {
+      "id": "silard",
+      "name": "Silard",
+      "tagline": "Marches every pawn forward.",
+      "opening": "any",
+      "elo": 370,
+      "depth": 1,
+      "noise": 240,
+      "style": {
+        "attack": 0.2,
+        "safety": 0.3,
+        "centre": 0.1,
+        "material": 1
+      }
+    },
+    {
+      "id": "harrdor",
+      "name": "Harrdor",
+      "tagline": "Still looking for the diagonal.",
+      "opening": "any",
+      "elo": 400,
+      "depth": 1,
+      "noise": 230,
+      "style": {
+        "attack": 0.2,
+        "safety": 0.3,
+        "centre": 0.1,
+        "material": 1
+      }
+    },
+    {
+      "id": "feyinn",
+      "name": "Feyinn",
+      "tagline": "Hops in a random direction.",
+      "opening": "any",
+      "elo": 440,
+      "depth": 1,
+      "noise": 210,
+      "style": {
+        "attack": 0.21,
+        "safety": 0.31,
+        "centre": 0.11,
+        "material": 1
+      }
+    },
+    {
+      "id": "vorinn",
+      "name": "Vorinn",
+      "tagline": "Happy to share his pieces.",
+      "opening": "any",
+      "elo": 520,
+      "depth": 1,
+      "noise": 180,
+      "style": {
+        "attack": 0.24,
+        "safety": 0.33,
+        "centre": 0.14,
+        "material": 1
+      }
+    },
+    {
+      "id": "bexash",
+      "name": "Bexash",
+      "tagline": "Stops for snacks mid-game.",
+      "opening": "any",
+      "elo": 560,
+      "depth": 1,
+      "noise": 160,
+      "style": {
+        "attack": 0.25,
+        "safety": 0.35,
+        "centre": 0.15,
+        "material": 1
+      }
+    },
+    {
+      "id": "lumash",
+      "name": "Lumash",
+      "tagline": "Just learned about castling.",
+      "opening": "any",
+      "elo": 600,
+      "depth": 1,
+      "noise": 140,
+      "style": {
+        "attack": 0.27,
+        "safety": 0.36,
+        "centre": 0.17,
+        "material": 1
+      }
+    },
+    {
+      "id": "prysion",
+      "name": "Prysion",
+      "tagline": "Moves slowly, but never blunders in the same way twice.",
+      "opening": "any",
+      "elo": 820,
+      "depth": 2,
+      "noise": 100,
+      "style": {
+        "attack": 0.34,
+        "safety": 0.42,
+        "centre": 0.24,
+        "material": 1
+      }
+    },
+    {
+      "id": "nevulon",
+      "name": "Nevulon",
+      "tagline": "Draws in every position.",
+      "opening": "any",
+      "elo": 880,
+      "depth": 2,
+      "noise": 90,
+      "style": {
+        "attack": 0.36,
+        "safety": 0.44,
+        "centre": 0.26,
+        "material": 1
+      }
+    },
+    {
+      "id": "oraow",
+      "name": "Oraow",
+      "tagline": "Encourages you after every move.",
+      "opening": "any",
+      "elo": 920,
+      "depth": 2,
+      "noise": 85,
+      "style": {
+        "attack": 0.37,
+        "safety": 0.45,
+        "centre": 0.27,
+        "material": 1
+      }
+    },
+    {
+      "id": "rhoeth",
+      "name": "Rhoeth",
+      "tagline": "Plays the moves from the book she studies.",
+      "opening": "any",
+      "elo": 1000,
+      "depth": 2,
+      "noise": 65,
+      "style": {
+        "attack": 0.4,
+        "safety": 0.47,
+        "centre": 0.3,
+        "material": 1
+      }
+    },
+    {
+      "id": "vyrek",
+      "name": "Vyrek",
+      "tagline": "Loves moving rooks to the corners.",
+      "opening": "any",
+      "elo": 1040,
+      "depth": 2,
+      "noise": 75,
+      "style": {
+        "attack": 0.41,
+        "safety": 0.48,
+        "centre": 0.31,
+        "material": 1
+      }
+    },
+    {
+      "id": "vyros",
+      "name": "Vyros",
+      "tagline": "Rushes the attack, then runs out of ideas.",
+      "opening": "any",
+      "elo": 1090,
+      "depth": 2,
+      "noise": 70,
+      "style": {
+        "attack": 0.43,
+        "safety": 0.5,
+        "centre": 0.33,
+        "material": 1
+      }
+    },
+    {
+      "id": "oskulon",
+      "name": "Oskulon",
+      "tagline": "Walks the king toward the centre.",
+      "opening": "any",
+      "elo": 1140,
+      "depth": 2,
+      "noise": 50,
+      "style": {
+        "attack": 0.45,
+        "safety": 0.51,
+        "centre": 0.35,
+        "material": 1
+      }
+    },
+    {
+      "id": "mirion",
+      "name": "Mirion",
+      "tagline": "Says little, calculates a lot.",
+      "opening": "any",
+      "elo": 1230,
+      "depth": 2,
+      "noise": 45,
+      "style": {
+        "attack": 0.48,
+        "safety": 0.54,
+        "centre": 0.38,
+        "material": 1
+      }
+    },
+    {
+      "id": "yulion",
+      "name": "Yulion",
+      "tagline": "Solid and reliable at every stage.",
+      "opening": "any",
+      "elo": 1320,
+      "depth": 2,
+      "noise": 35,
+      "style": {
+        "attack": 0.51,
+        "safety": 0.56,
+        "centre": 0.41,
+        "material": 1
+      }
+    },
+    {
+      "id": "eldven",
+      "name": "Eldven",
+      "tagline": "Sets traps in quiet positions.",
+      "opening": "any",
+      "elo": 1400,
+      "depth": 3,
+      "noise": 30,
+      "style": {
+        "attack": 0.53,
+        "safety": 0.59,
+        "centre": 0.43,
+        "material": 1
+      }
+    },
+    {
+      "id": "zarmir",
+      "name": "Zarmir",
+      "tagline": "Plays risky moves on purpose.",
+      "opening": "any",
+      "elo": 1460,
+      "depth": 3,
+      "noise": 28,
+      "style": {
+        "attack": 0.55,
+        "safety": 0.6,
+        "centre": 0.45,
+        "material": 1
+      }
+    },
+    {
+      "id": "yulek",
+      "name": "Yulek",
+      "tagline": "Spots tactics two moves early.",
+      "opening": "any",
+      "elo": 1530,
+      "depth": 3,
+      "noise": 22,
+      "style": {
+        "attack": 0.58,
+        "safety": 0.62,
+        "centre": 0.48,
+        "material": 1
+      }
+    },
+    {
+      "id": "oruven",
+      "name": "Oruven",
+      "tagline": "Has a plan that takes twenty moves.",
+      "opening": "any",
+      "elo": 1600,
+      "depth": 3,
+      "noise": 18,
+      "style": {
+        "attack": 0.6,
+        "safety": 0.64,
+        "centre": 0.5,
+        "material": 1
+      }
+    },
+    {
+      "id": "dunard",
+      "name": "Dunard",
+      "tagline": "Protects the king like a castle.",
+      "opening": "any",
+      "elo": 1660,
+      "depth": 3,
+      "noise": 15,
+      "style": {
+        "attack": 0.62,
+        "safety": 0.66,
+        "centre": 0.52,
+        "material": 1
+      }
+    },
+    {
+      "id": "feyima",
+      "name": "Feyima",
+      "tagline": "Decides in a flash, usually correctly.",
+      "opening": "any",
+      "elo": 1720,
+      "depth": 3,
+      "noise": 20,
+      "style": {
+        "attack": 0.64,
+        "safety": 0.68,
+        "centre": 0.54,
+        "material": 1
+      }
+    },
+    {
+      "id": "gloul",
+      "name": "Gloul",
+      "tagline": "Gains time with every move.",
+      "opening": "any",
+      "elo": 1780,
+      "depth": 3,
+      "noise": 14,
+      "style": {
+        "attack": 0.66,
+        "safety": 0.69,
+        "centre": 0.56,
+        "material": 1
+      }
+    },
+    {
+      "id": "yoryr",
+      "name": "Yoryr",
+      "tagline": "Controls the centre with pawns.",
+      "opening": "any",
+      "elo": 1830,
+      "depth": 3,
+      "noise": 12,
+      "style": {
+        "attack": 0.68,
+        "safety": 0.71,
+        "centre": 0.58,
+        "material": 1
+      }
+    },
+    {
+      "id": "gorulon",
+      "name": "Gorulon",
+      "tagline": "Trades pieces for a better structure.",
+      "opening": "any",
+      "elo": 1880,
+      "depth": 4,
+      "noise": 10,
+      "style": {
+        "attack": 0.69,
+        "safety": 0.72,
+        "centre": 0.59,
+        "material": 1
+      }
+    },
+    {
+      "id": "prysul",
+      "name": "Prysul",
+      "tagline": "Opens lines with discovered attacks.",
+      "opening": "any",
+      "elo": 1930,
+      "depth": 4,
+      "noise": 9,
+      "style": {
+        "attack": 0.71,
+        "safety": 0.74,
+        "centre": 0.61,
+        "material": 1
+      }
+    },
+    {
+      "id": "bexion",
+      "name": "Bexion",
+      "tagline": "Inserts a surprise move at the right moment.",
+      "opening": "any",
+      "elo": 2000,
+      "depth": 4,
+      "noise": 8,
+      "style": {
+        "attack": 0.73,
+        "safety": 0.76,
+        "centre": 0.63,
+        "material": 1
+      }
+    },
+    {
+      "id": "calax",
+      "name": "Calax",
+      "tagline": "Stops your plans before they start.",
+      "opening": "any",
+      "elo": 2080,
+      "depth": 4,
+      "noise": 7,
+      "style": {
+        "attack": 0.76,
+        "safety": 0.78,
+        "centre": 0.66,
+        "material": 1
+      }
+    },
+    {
+      "id": "gormir",
+      "name": "Gormir",
+      "tagline": "Makes every knight and bishop count.",
+      "opening": "any",
+      "elo": 2120,
+      "depth": 4,
+      "noise": 5,
+      "style": {
+        "attack": 0.77,
+        "safety": 0.79,
+        "centre": 0.67,
+        "material": 1
+      }
+    },
+    {
+      "id": "mirmir",
+      "name": "Mirmir",
+      "tagline": "Plants a knight on a strong square.",
+      "opening": "any",
+      "elo": 2180,
+      "depth": 4,
+      "noise": 5,
+      "style": {
+        "attack": 0.79,
+        "safety": 0.81,
+        "centre": 0.69,
+        "material": 1
+      }
+    },
+    {
+      "id": "veskith",
+      "name": "Veskith",
+      "tagline": "Lifts rooks to attack the king.",
+      "opening": "any",
+      "elo": 2220,
+      "depth": 4,
+      "noise": 4,
+      "style": {
+        "attack": 0.81,
+        "safety": 0.82,
+        "centre": 0.71,
+        "material": 1
+      }
+    },
+    {
+      "id": "korinn",
+      "name": "Korinn",
+      "tagline": "Storms the king side with pawns.",
+      "opening": "any",
+      "elo": 2280,
+      "depth": 4,
+      "noise": 3,
+      "style": {
+        "attack": 0.83,
+        "safety": 0.84,
+        "centre": 0.73,
+        "material": 1
+      }
+    },
+    {
+      "id": "sarax",
+      "name": "Sarax",
+      "tagline": "Calculates endgames to the last move.",
+      "opening": "any",
+      "elo": 2330,
+      "depth": 5,
+      "noise": 2,
+      "style": {
+        "attack": 0.84,
+        "safety": 0.85,
+        "centre": 0.74,
+        "material": 1
+      }
+    },
+    {
+      "id": "ikyr",
+      "name": "Ikyr",
+      "tagline": "Takes the opposition every time.",
+      "opening": "any",
+      "elo": 2370,
+      "depth": 5,
+      "noise": 2,
+      "style": {
+        "attack": 0.86,
+        "safety": 0.86,
+        "centre": 0.76,
+        "material": 1
+      }
+    },
+    {
+      "id": "pelldor",
+      "name": "Pelldor",
+      "tagline": "Sacrifices with precise calculation.",
+      "opening": "any",
+      "elo": 2420,
+      "depth": 5,
+      "noise": 1,
+      "style": {
+        "attack": 0.87,
+        "safety": 0.88,
+        "centre": 0.77,
+        "material": 1
+      }
+    },
+    {
+      "id": "oskvek",
+      "name": "Oskvek",
+      "tagline": "Searches deeper than anyone else.",
+      "opening": "any",
+      "elo": 2470,
+      "depth": 5,
+      "noise": 1,
+      "style": {
+        "attack": 0.89,
+        "safety": 0.89,
+        "centre": 0.79,
+        "material": 1
+      }
+    },
+    {
+      "id": "issven",
+      "name": "Issven",
+      "tagline": "Quiet moves, deadly results.",
+      "opening": "any",
+      "elo": 2510,
+      "depth": 5,
+      "noise": 1,
+      "style": {
+        "attack": 0.9,
+        "safety": 0.9,
+        "centre": 0.8,
+        "material": 1
+      }
+    },
+    {
+      "id": "dunith",
+      "name": "Dunith",
+      "tagline": "Sees the whole board at once.",
+      "opening": "any",
+      "elo": 2560,
+      "depth": 6,
+      "noise": 0,
+      "style": {
+        "attack": 0.9,
+        "safety": 0.9,
+        "centre": 0.8,
+        "material": 1
+      }
+    },
+    {
+      "id": "korek",
+      "name": "Korek",
+      "tagline": "Almost never makes a mistake.",
+      "opening": "any",
+      "elo": 2590,
+      "depth": 6,
+      "noise": 0,
+      "style": {
+        "attack": 0.9,
+        "safety": 0.9,
+        "centre": 0.8,
+        "material": 1
+      }
+    },
+    {
+      "id": "calash",
+      "name": "Calash",
+      "tagline": "The highest-rated bot in the club.",
+      "opening": "any",
+      "elo": 2620,
+      "depth": 6,
+      "noise": 0,
+      "style": {
+        "attack": 0.9,
+        "safety": 0.9,
+        "centre": 0.8,
+        "material": 1
+      },
+      "time": 2000
+    },
+    {
+      "id": "nyxax",
+      "name": "Nyxax",
+      "tagline": "Learning the rules one piece at a time.",
+      "opening": "any",
+      "elo": 250,
+      "depth": 1,
+      "noise": 170,
+      "style": {
+        "attack": 0.2,
+        "safety": 0.3,
+        "centre": 0.1,
+        "material": 1
+      }
+    },
+    {
+      "id": "ikard",
+      "name": "Ikard",
+      "tagline": "Builds a plan and sticks to it.",
+      "opening": "any",
+      "elo": 274,
+      "depth": 1,
+      "noise": 168,
+      "style": {
+        "attack": 0.2,
+        "safety": 0.3,
+        "centre": 0.1,
+        "material": 1
+      }
+    },
+    {
+      "id": "ulax",
+      "name": "Ulax",
+      "tagline": "Studies openings and remembers them.",
+      "opening": "any",
+      "elo": 297,
+      "depth": 1,
+      "noise": 166,
+      "style": {
+        "attack": 0.2,
+        "safety": 0.3,
+        "centre": 0.1,
+        "material": 1
+      }
+    },
+    {
+      "id": "pellow",
+      "name": "Pellow",
+      "tagline": "Plays solid moves and hopes you blunder.",
+      "opening": "any",
+      "elo": 321,
+      "depth": 1,
+      "noise": 164,
+      "style": {
+        "attack": 0.2,
+        "safety": 0.3,
+        "centre": 0.1,
+        "material": 1
+      }
+    },
+    {
+      "id": "uvelulon",
+      "name": "Uvelulon",
+      "tagline": "Happy to sacrifice a pawn for initiative.",
+      "opening": "any",
+      "elo": 345,
+      "depth": 1,
+      "noise": 162,
+      "style": {
+        "attack": 0.2,
+        "safety": 0.3,
+        "centre": 0.1,
+        "material": 1
+      }
+    },
+    {
+      "id": "jorash",
+      "name": "Jorash",
+      "tagline": "Deep planning, slow and steady.",
+      "opening": "any",
+      "elo": 369,
+      "depth": 1,
+      "noise": 160,
+      "style": {
+        "attack": 0.2,
+        "safety": 0.3,
+        "centre": 0.1,
+        "material": 1
+      }
+    },
+    {
+      "id": "thaldor",
+      "name": "Thaldor",
+      "tagline": "Enjoys trading pieces for fun.",
+      "opening": "any",
+      "elo": 392,
+      "depth": 1,
+      "noise": 159,
+      "style": {
+        "attack": 0.2,
+        "safety": 0.3,
+        "centre": 0.1,
+        "material": 1
+      }
+    },
+    {
+      "id": "zarinn",
+      "name": "Zarinn",
+      "tagline": "Calm under pressure, rarely hurried.",
+      "opening": "any",
+      "elo": 416,
+      "depth": 1,
+      "noise": 157,
+      "style": {
+        "attack": 0.21,
+        "safety": 0.3,
+        "centre": 0.11,
+        "material": 1
+      }
+    },
+    {
+      "id": "mirard",
+      "name": "Mirard",
+      "tagline": "Rarely makes a mistake in the endgame.",
+      "opening": "any",
+      "elo": 440,
+      "depth": 1,
+      "noise": 155,
+      "style": {
+        "attack": 0.21,
+        "safety": 0.31,
+        "centre": 0.11,
+        "material": 1
+      }
+    },
+    {
+      "id": "frixima",
+      "name": "Frixima",
+      "tagline": "Quiet, careful, and patient.",
+      "opening": "any",
+      "elo": 464,
+      "depth": 1,
+      "noise": 153,
+      "style": {
+        "attack": 0.22,
+        "safety": 0.32,
+        "centre": 0.12,
+        "material": 1
+      }
+    },
+    {
+      "id": "silima",
+      "name": "Silima",
+      "tagline": "Keeps the position closed and waits.",
+      "opening": "any",
+      "elo": 487,
+      "depth": 1,
+      "noise": 151,
+      "style": {
+        "attack": 0.23,
+        "safety": 0.32,
+        "centre": 0.13,
+        "material": 1
+      }
+    },
+    {
+      "id": "quarvek",
+      "name": "Quarvek",
+      "tagline": "Precise and methodical in every phase.",
+      "opening": "any",
+      "elo": 511,
+      "depth": 1,
+      "noise": 149,
+      "style": {
+        "attack": 0.24,
+        "safety": 0.33,
+        "centre": 0.14,
+        "material": 1
+      }
+    },
+    {
+      "id": "talven",
+      "name": "Talven",
+      "tagline": "Loves open files and open attacks.",
+      "opening": "any",
+      "elo": 535,
+      "depth": 1,
+      "noise": 147,
+      "style": {
+        "attack": 0.24,
+        "safety": 0.34,
+        "centre": 0.14,
+        "material": 1
+      }
+    },
+    {
+      "id": "vorven",
+      "name": "Vorven",
+      "tagline": "Likes central pawns and knights.",
+      "opening": "any",
+      "elo": 559,
+      "depth": 1,
+      "noise": 145,
+      "style": {
+        "attack": 0.25,
+        "safety": 0.35,
+        "centre": 0.15,
+        "material": 1
+      }
+    },
+    {
+      "id": "harrard",
+      "name": "Harrard",
+      "tagline": "Almost never loses a won position.",
+      "opening": "any",
+      "elo": 582,
+      "depth": 1,
+      "noise": 143,
+      "style": {
+        "attack": 0.26,
+        "safety": 0.35,
+        "centre": 0.16,
+        "material": 1
+      }
+    },
+    {
+      "id": "talow",
+      "name": "Talow",
+      "tagline": "Attacks the king whenever possible.",
+      "opening": "any",
+      "elo": 606,
+      "depth": 1,
+      "noise": 142,
+      "style": {
+        "attack": 0.27,
+        "safety": 0.36,
+        "centre": 0.17,
+        "material": 1
+      }
+    },
+    {
+      "id": "oskven",
+      "name": "Oskven",
+      "tagline": "Finds tactics, but not always the best one.",
+      "opening": "any",
+      "elo": 630,
+      "depth": 1,
+      "noise": 140,
+      "style": {
+        "attack": 0.28,
+        "safety": 0.37,
+        "centre": 0.18,
+        "material": 1
+      }
+    },
+    {
+      "id": "wexax",
+      "name": "Wexax",
+      "tagline": "Punishes every slight inaccuracy.",
+      "opening": "any",
+      "elo": 654,
+      "depth": 1,
+      "noise": 138,
+      "style": {
+        "attack": 0.28,
+        "safety": 0.37,
+        "centre": 0.18,
+        "material": 1
+      }
+    },
+    {
+      "id": "jorith",
+      "name": "Jorith",
+      "tagline": "Would rather win on time than on board.",
+      "opening": "any",
+      "elo": 677,
+      "depth": 1,
+      "noise": 136,
+      "style": {
+        "attack": 0.29,
+        "safety": 0.38,
+        "centre": 0.19,
+        "material": 1
+      }
+    },
+    {
+      "id": "zarard",
+      "name": "Zarard",
+      "tagline": "Plays quickly and rarely looks back.",
+      "opening": "any",
+      "elo": 701,
+      "depth": 1,
+      "noise": 134,
+      "style": {
+        "attack": 0.3,
+        "safety": 0.39,
+        "centre": 0.2,
+        "material": 1
+      }
+    },
+    {
+      "id": "dunos",
+      "name": "Dunos",
+      "tagline": "Learning the rules one piece at a time.",
+      "opening": "any",
+      "elo": 725,
+      "depth": 1,
+      "noise": 132,
+      "style": {
+        "attack": 0.31,
+        "safety": 0.39,
+        "centre": 0.21,
+        "material": 1
+      }
+    },
+    {
+      "id": "feyash",
+      "name": "Feyash",
+      "tagline": "Builds a plan and sticks to it.",
+      "opening": "any",
+      "elo": 748,
+      "depth": 1,
+      "noise": 130,
+      "style": {
+        "attack": 0.32,
+        "safety": 0.4,
+        "centre": 0.22,
+        "material": 1
+      }
+    },
+    {
+      "id": "feyvek",
+      "name": "Feyvek",
+      "tagline": "Studies openings and remembers them.",
+      "opening": "any",
+      "elo": 772,
+      "depth": 1,
+      "noise": 128,
+      "style": {
+        "attack": 0.32,
+        "safety": 0.41,
+        "centre": 0.22,
+        "material": 1
+      }
+    },
+    {
+      "id": "dorrima",
+      "name": "Dorrima",
+      "tagline": "Plays solid moves and hopes you blunder.",
+      "opening": "any",
+      "elo": 796,
+      "depth": 1,
+      "noise": 126,
+      "style": {
+        "attack": 0.33,
+        "safety": 0.41,
+        "centre": 0.23,
+        "material": 1
+      }
+    },
+    {
+      "id": "yorion",
+      "name": "Yorion",
+      "tagline": "Happy to sacrifice a pawn for initiative.",
+      "opening": "any",
+      "elo": 820,
+      "depth": 2,
+      "noise": 124,
+      "style": {
+        "attack": 0.34,
+        "safety": 0.42,
+        "centre": 0.24,
+        "material": 1
+      }
+    },
+    {
+      "id": "yulash",
+      "name": "Yulash",
+      "tagline": "Deep planning, slow and steady.",
+      "opening": "any",
+      "elo": 843,
+      "depth": 2,
+      "noise": 123,
+      "style": {
+        "attack": 0.35,
+        "safety": 0.43,
+        "centre": 0.25,
+        "material": 1
+      }
+    },
+    {
+      "id": "mazax",
+      "name": "Mazax",
+      "tagline": "Enjoys trading pieces for fun.",
+      "opening": "any",
+      "elo": 867,
+      "depth": 2,
+      "noise": 121,
+      "style": {
+        "attack": 0.36,
+        "safety": 0.43,
+        "centre": 0.26,
+        "material": 1
+      }
+    },
+    {
+      "id": "oraeth",
+      "name": "Oraeth",
+      "tagline": "Calm under pressure, rarely hurried.",
+      "opening": "any",
+      "elo": 891,
+      "depth": 2,
+      "noise": 119,
+      "style": {
+        "attack": 0.36,
+        "safety": 0.44,
+        "centre": 0.26,
+        "material": 1
+      }
+    },
+    {
+      "id": "nyxdor",
+      "name": "Nyxdor",
+      "tagline": "Rarely makes a mistake in the endgame.",
+      "opening": "any",
+      "elo": 915,
+      "depth": 2,
+      "noise": 117,
+      "style": {
+        "attack": 0.37,
+        "safety": 0.45,
+        "centre": 0.27,
+        "material": 1
+      }
+    },
+    {
+      "id": "ulith",
+      "name": "Ulith",
+      "tagline": "Quiet, careful, and patient.",
+      "opening": "any",
+      "elo": 938,
+      "depth": 2,
+      "noise": 115,
+      "style": {
+        "attack": 0.38,
+        "safety": 0.45,
+        "centre": 0.28,
+        "material": 1
+      }
+    },
+    {
+      "id": "zenong",
+      "name": "Zenong",
+      "tagline": "Keeps the position closed and waits.",
+      "opening": "any",
+      "elo": 962,
+      "depth": 2,
+      "noise": 113,
+      "style": {
+        "attack": 0.39,
+        "safety": 0.46,
+        "centre": 0.29,
+        "material": 1
+      }
+    },
+    {
+      "id": "harrmir",
+      "name": "Harrmir",
+      "tagline": "Precise and methodical in every phase.",
+      "opening": "any",
+      "elo": 986,
+      "depth": 2,
+      "noise": 111,
+      "style": {
+        "attack": 0.4,
+        "safety": 0.47,
+        "centre": 0.3,
+        "material": 1
+      }
+    },
+    {
+      "id": "rhyos",
+      "name": "Rhyos",
+      "tagline": "Loves open files and open attacks.",
+      "opening": "any",
+      "elo": 1010,
+      "depth": 2,
+      "noise": 109,
+      "style": {
+        "attack": 0.4,
+        "safety": 0.47,
+        "centre": 0.3,
+        "material": 1
+      }
+    },
+    {
+      "id": "prysax",
+      "name": "Prysax",
+      "tagline": "Likes central pawns and knights.",
+      "opening": "any",
+      "elo": 1033,
+      "depth": 2,
+      "noise": 107,
+      "style": {
+        "attack": 0.41,
+        "safety": 0.48,
+        "centre": 0.31,
+        "material": 1
+      }
+    },
+    {
+      "id": "wynax",
+      "name": "Wynax",
+      "tagline": "Almost never loses a won position.",
+      "opening": "any",
+      "elo": 1057,
+      "depth": 2,
+      "noise": 105,
+      "style": {
+        "attack": 0.42,
+        "safety": 0.49,
+        "centre": 0.32,
+        "material": 1
+      }
+    },
+    {
+      "id": "glovek",
+      "name": "Glovek",
+      "tagline": "Attacks the king whenever possible.",
+      "opening": "any",
+      "elo": 1081,
+      "depth": 2,
+      "noise": 104,
+      "style": {
+        "attack": 0.43,
+        "safety": 0.49,
+        "centre": 0.33,
+        "material": 1
+      }
+    },
+    {
+      "id": "vyrion",
+      "name": "Vyrion",
+      "tagline": "Finds tactics, but not always the best one.",
+      "opening": "any",
+      "elo": 1105,
+      "depth": 2,
+      "noise": 102,
+      "style": {
+        "attack": 0.43,
+        "safety": 0.5,
+        "centre": 0.33,
+        "material": 1
+      }
+    },
+    {
+      "id": "issax",
+      "name": "Issax",
+      "tagline": "Punishes every slight inaccuracy.",
+      "opening": "any",
+      "elo": 1128,
+      "depth": 2,
+      "noise": 100,
+      "style": {
+        "attack": 0.44,
+        "safety": 0.51,
+        "centre": 0.34,
+        "material": 1
+      }
+    },
+    {
+      "id": "halong",
+      "name": "Halong",
+      "tagline": "Would rather win on time than on board.",
+      "opening": "any",
+      "elo": 1152,
+      "depth": 2,
+      "noise": 98,
+      "style": {
+        "attack": 0.45,
+        "safety": 0.51,
+        "centre": 0.35,
+        "material": 1
+      }
+    },
+    {
+      "id": "torven",
+      "name": "Torven",
+      "tagline": "Plays quickly and rarely looks back.",
+      "opening": "any",
+      "elo": 1176,
+      "depth": 2,
+      "noise": 96,
+      "style": {
+        "attack": 0.46,
+        "safety": 0.52,
+        "centre": 0.36,
+        "material": 1
+      }
+    },
+    {
+      "id": "veskdor",
+      "name": "Veskdor",
+      "tagline": "Learning the rules one piece at a time.",
+      "opening": "any",
+      "elo": 1199,
+      "depth": 2,
+      "noise": 94,
+      "style": {
+        "attack": 0.47,
+        "safety": 0.53,
+        "centre": 0.37,
+        "material": 1
+      }
+    },
+    {
+      "id": "halow",
+      "name": "Halow",
+      "tagline": "Builds a plan and sticks to it.",
+      "opening": "any",
+      "elo": 1223,
+      "depth": 2,
+      "noise": 92,
+      "style": {
+        "attack": 0.47,
+        "safety": 0.54,
+        "centre": 0.37,
+        "material": 1
+      }
+    },
+    {
+      "id": "zimith",
+      "name": "Zimith",
+      "tagline": "Studies openings and remembers them.",
+      "opening": "any",
+      "elo": 1247,
+      "depth": 2,
+      "noise": 90,
+      "style": {
+        "attack": 0.48,
+        "safety": 0.54,
+        "centre": 0.38,
+        "material": 1
+      }
+    },
+    {
+      "id": "zarong",
+      "name": "Zarong",
+      "tagline": "Plays solid moves and hopes you blunder.",
+      "opening": "any",
+      "elo": 1271,
+      "depth": 2,
+      "noise": 88,
+      "style": {
+        "attack": 0.49,
+        "safety": 0.55,
+        "centre": 0.39,
+        "material": 1
+      }
+    },
+    {
+      "id": "jorax",
+      "name": "Jorax",
+      "tagline": "Happy to sacrifice a pawn for initiative.",
+      "opening": "any",
+      "elo": 1294,
+      "depth": 2,
+      "noise": 86,
+      "style": {
+        "attack": 0.5,
+        "safety": 0.56,
+        "centre": 0.4,
+        "material": 1
+      }
+    },
+    {
+      "id": "lumard",
+      "name": "Lumard",
+      "tagline": "Deep planning, slow and steady.",
+      "opening": "any",
+      "elo": 1318,
+      "depth": 2,
+      "noise": 85,
+      "style": {
+        "attack": 0.51,
+        "safety": 0.56,
+        "centre": 0.41,
+        "material": 1
+      }
+    },
+    {
+      "id": "kelax",
+      "name": "Kelax",
+      "tagline": "Enjoys trading pieces for fun.",
+      "opening": "any",
+      "elo": 1342,
+      "depth": 2,
+      "noise": 83,
+      "style": {
+        "attack": 0.51,
+        "safety": 0.57,
+        "centre": 0.41,
+        "material": 1
+      }
+    },
+    {
+      "id": "silash",
+      "name": "Silash",
+      "tagline": "Calm under pressure, rarely hurried.",
+      "opening": "any",
+      "elo": 1366,
+      "depth": 2,
+      "noise": 81,
+      "style": {
+        "attack": 0.52,
+        "safety": 0.58,
+        "centre": 0.42,
+        "material": 1
+      }
+    },
+    {
+      "id": "silong",
+      "name": "Silong",
+      "tagline": "Rarely makes a mistake in the endgame.",
+      "opening": "any",
+      "elo": 1389,
+      "depth": 2,
+      "noise": 79,
+      "style": {
+        "attack": 0.53,
+        "safety": 0.58,
+        "centre": 0.43,
+        "material": 1
+      }
+    },
+    {
+      "id": "oravek",
+      "name": "Oravek",
+      "tagline": "Quiet, careful, and patient.",
+      "opening": "any",
+      "elo": 1413,
+      "depth": 2,
+      "noise": 77,
+      "style": {
+        "attack": 0.54,
+        "safety": 0.59,
+        "centre": 0.44,
+        "material": 1
+      }
+    },
+    {
+      "id": "bexyr",
+      "name": "Bexyr",
+      "tagline": "Keeps the position closed and waits.",
+      "opening": "any",
+      "elo": 1437,
+      "depth": 2,
+      "noise": 75,
+      "style": {
+        "attack": 0.55,
+        "safety": 0.6,
+        "centre": 0.45,
+        "material": 1
+      }
+    },
+    {
+      "id": "sarong",
+      "name": "Sarong",
+      "tagline": "Precise and methodical in every phase.",
+      "opening": "any",
+      "elo": 1461,
+      "depth": 2,
+      "noise": 73,
+      "style": {
+        "attack": 0.55,
+        "safety": 0.6,
+        "centre": 0.45,
+        "material": 1
+      }
+    },
+    {
+      "id": "ziminn",
+      "name": "Ziminn",
+      "tagline": "Loves open files and open attacks.",
+      "opening": "any",
+      "elo": 1484,
+      "depth": 2,
+      "noise": 71,
+      "style": {
+        "attack": 0.56,
+        "safety": 0.61,
+        "centre": 0.46,
+        "material": 1
+      }
+    },
+    {
+      "id": "talinn",
+      "name": "Talinn",
+      "tagline": "Likes central pawns and knights.",
+      "opening": "any",
+      "elo": 1508,
+      "depth": 2,
+      "noise": 69,
+      "style": {
+        "attack": 0.57,
+        "safety": 0.62,
+        "centre": 0.47,
+        "material": 1
+      }
+    },
+    {
+      "id": "rhoulon",
+      "name": "Rhoulon",
+      "tagline": "Almost never loses a won position.",
+      "opening": "any",
+      "elo": 1532,
+      "depth": 2,
+      "noise": 67,
+      "style": {
+        "attack": 0.58,
+        "safety": 0.62,
+        "centre": 0.48,
+        "material": 1
+      }
+    },
+    {
+      "id": "lumyr",
+      "name": "Lumyr",
+      "tagline": "Attacks the king whenever possible.",
+      "opening": "any",
+      "elo": 1556,
+      "depth": 2,
+      "noise": 66,
+      "style": {
+        "attack": 0.59,
+        "safety": 0.63,
+        "centre": 0.49,
+        "material": 1
+      }
+    },
+    {
+      "id": "sarmir",
+      "name": "Sarmir",
+      "tagline": "Finds tactics, but not always the best one.",
+      "opening": "any",
+      "elo": 1579,
+      "depth": 2,
+      "noise": 64,
+      "style": {
+        "attack": 0.59,
+        "safety": 0.64,
+        "centre": 0.49,
+        "material": 1
+      }
+    },
+    {
+      "id": "rhodor",
+      "name": "Rhodor",
+      "tagline": "Punishes every slight inaccuracy.",
+      "opening": "any",
+      "elo": 1603,
+      "depth": 3,
+      "noise": 62,
+      "style": {
+        "attack": 0.6,
+        "safety": 0.64,
+        "centre": 0.5,
+        "material": 1
+      }
+    },
+    {
+      "id": "vorith",
+      "name": "Vorith",
+      "tagline": "Would rather win on time than on board.",
+      "opening": "any",
+      "elo": 1627,
+      "depth": 3,
+      "noise": 60,
+      "style": {
+        "attack": 0.61,
+        "safety": 0.65,
+        "centre": 0.51,
+        "material": 1
+      }
+    },
+    {
+      "id": "frixvek",
+      "name": "Frixvek",
+      "tagline": "Plays quickly and rarely looks back.",
+      "opening": "any",
+      "elo": 1651,
+      "depth": 3,
+      "noise": 58,
+      "style": {
+        "attack": 0.62,
+        "safety": 0.66,
+        "centre": 0.52,
+        "material": 1
+      }
+    },
+    {
+      "id": "orueth",
+      "name": "Orueth",
+      "tagline": "Learning the rules one piece at a time.",
+      "opening": "any",
+      "elo": 1674,
+      "depth": 3,
+      "noise": 56,
+      "style": {
+        "attack": 0.62,
+        "safety": 0.66,
+        "centre": 0.52,
+        "material": 1
+      }
+    },
+    {
+      "id": "sildor",
+      "name": "Sildor",
+      "tagline": "Builds a plan and sticks to it.",
+      "opening": "any",
+      "elo": 1698,
+      "depth": 3,
+      "noise": 54,
+      "style": {
+        "attack": 0.63,
+        "safety": 0.67,
+        "centre": 0.53,
+        "material": 1
+      }
+    },
+    {
+      "id": "neveth",
+      "name": "Neveth",
+      "tagline": "Studies openings and remembers them.",
+      "opening": "any",
+      "elo": 1722,
+      "depth": 3,
+      "noise": 52,
+      "style": {
+        "attack": 0.64,
+        "safety": 0.68,
+        "centre": 0.54,
+        "material": 1
+      }
+    },
+    {
+      "id": "quarek",
+      "name": "Quarek",
+      "tagline": "Plays solid moves and hopes you blunder.",
+      "opening": "any",
+      "elo": 1745,
+      "depth": 3,
+      "noise": 50,
+      "style": {
+        "attack": 0.65,
+        "safety": 0.68,
+        "centre": 0.55,
+        "material": 1
+      }
+    },
+    {
+      "id": "uvelvek",
+      "name": "Uvelvek",
+      "tagline": "Happy to sacrifice a pawn for initiative.",
+      "opening": "any",
+      "elo": 1769,
+      "depth": 3,
+      "noise": 48,
+      "style": {
+        "attack": 0.66,
+        "safety": 0.69,
+        "centre": 0.56,
+        "material": 1
+      }
+    },
+    {
+      "id": "eldard",
+      "name": "Eldard",
+      "tagline": "Deep planning, slow and steady.",
+      "opening": "any",
+      "elo": 1793,
+      "depth": 3,
+      "noise": 47,
+      "style": {
+        "attack": 0.66,
+        "safety": 0.7,
+        "centre": 0.56,
+        "material": 1
+      }
+    },
+    {
+      "id": "feyax",
+      "name": "Feyax",
+      "tagline": "Enjoys trading pieces for fun.",
+      "opening": "any",
+      "elo": 1817,
+      "depth": 3,
+      "noise": 45,
+      "style": {
+        "attack": 0.67,
+        "safety": 0.7,
+        "centre": 0.57,
+        "material": 1
+      }
+    },
+    {
+      "id": "ulvek",
+      "name": "Ulvek",
+      "tagline": "Calm under pressure, rarely hurried.",
+      "opening": "any",
+      "elo": 1840,
+      "depth": 3,
+      "noise": 43,
+      "style": {
+        "attack": 0.68,
+        "safety": 0.71,
+        "centre": 0.58,
+        "material": 1
+      }
+    },
+    {
+      "id": "feyith",
+      "name": "Feyith",
+      "tagline": "Rarely makes a mistake in the endgame.",
+      "opening": "any",
+      "elo": 1864,
+      "depth": 3,
+      "noise": 41,
+      "style": {
+        "attack": 0.69,
+        "safety": 0.72,
+        "centre": 0.59,
+        "material": 1
+      }
+    },
+    {
+      "id": "lorros",
+      "name": "Lorros",
+      "tagline": "Quiet, careful, and patient.",
+      "opening": "any",
+      "elo": 1888,
+      "depth": 3,
+      "noise": 39,
+      "style": {
+        "attack": 0.7,
+        "safety": 0.73,
+        "centre": 0.6,
+        "material": 1
+      }
+    },
+    {
+      "id": "korash",
+      "name": "Korash",
+      "tagline": "Keeps the position closed and waits.",
+      "opening": "any",
+      "elo": 1912,
+      "depth": 3,
+      "noise": 37,
+      "style": {
+        "attack": 0.7,
+        "safety": 0.73,
+        "centre": 0.6,
+        "material": 1
+      }
+    },
+    {
+      "id": "kelul",
+      "name": "Kelul",
+      "tagline": "Precise and methodical in every phase.",
+      "opening": "any",
+      "elo": 1935,
+      "depth": 3,
+      "noise": 35,
+      "style": {
+        "attack": 0.71,
+        "safety": 0.74,
+        "centre": 0.61,
+        "material": 1
+      }
+    },
+    {
+      "id": "nevvek",
+      "name": "Nevvek",
+      "tagline": "Loves open files and open attacks.",
+      "opening": "any",
+      "elo": 1959,
+      "depth": 3,
+      "noise": 33,
+      "style": {
+        "attack": 0.72,
+        "safety": 0.75,
+        "centre": 0.62,
+        "material": 1
+      }
+    },
+    {
+      "id": "pellith",
+      "name": "Pellith",
+      "tagline": "Likes central pawns and knights.",
+      "opening": "any",
+      "elo": 1983,
+      "depth": 3,
+      "noise": 31,
+      "style": {
+        "attack": 0.73,
+        "safety": 0.75,
+        "centre": 0.63,
+        "material": 1
+      }
+    },
+    {
+      "id": "thalyr",
+      "name": "Thalyr",
+      "tagline": "Almost never loses a won position.",
+      "opening": "any",
+      "elo": 2007,
+      "depth": 3,
+      "noise": 29,
+      "style": {
+        "attack": 0.74,
+        "safety": 0.76,
+        "centre": 0.64,
+        "material": 1
+      }
+    },
+    {
+      "id": "lorrima",
+      "name": "Lorrima",
+      "tagline": "Attacks the king whenever possible.",
+      "opening": "any",
+      "elo": 2030,
+      "depth": 3,
+      "noise": 28,
+      "style": {
+        "attack": 0.74,
+        "safety": 0.77,
+        "centre": 0.64,
+        "material": 1
+      }
+    },
+    {
+      "id": "xanima",
+      "name": "Xanima",
+      "tagline": "Finds tactics, but not always the best one.",
+      "opening": "any",
+      "elo": 2054,
+      "depth": 3,
+      "noise": 26,
+      "style": {
+        "attack": 0.75,
+        "safety": 0.77,
+        "centre": 0.65,
+        "material": 1
+      }
+    },
+    {
+      "id": "dunow",
+      "name": "Dunow",
+      "tagline": "Punishes every slight inaccuracy.",
+      "opening": "any",
+      "elo": 2078,
+      "depth": 3,
+      "noise": 24,
+      "style": {
+        "attack": 0.76,
+        "safety": 0.78,
+        "centre": 0.66,
+        "material": 1
+      }
+    },
+    {
+      "id": "jorard",
+      "name": "Jorard",
+      "tagline": "Would rather win on time than on board.",
+      "opening": "any",
+      "elo": 2102,
+      "depth": 4,
+      "noise": 22,
+      "style": {
+        "attack": 0.77,
+        "safety": 0.79,
+        "centre": 0.67,
+        "material": 1
+      }
+    },
+    {
+      "id": "sardor",
+      "name": "Sardor",
+      "tagline": "Plays quickly and rarely looks back.",
+      "opening": "any",
+      "elo": 2125,
+      "depth": 4,
+      "noise": 20,
+      "style": {
+        "attack": 0.77,
+        "safety": 0.79,
+        "centre": 0.67,
+        "material": 1
+      }
+    },
+    {
+      "id": "nevith",
+      "name": "Nevith",
+      "tagline": "Learning the rules one piece at a time.",
+      "opening": "any",
+      "elo": 2149,
+      "depth": 4,
+      "noise": 18,
+      "style": {
+        "attack": 0.78,
+        "safety": 0.8,
+        "centre": 0.68,
+        "material": 1
+      }
+    },
+    {
+      "id": "brennong",
+      "name": "Brennong",
+      "tagline": "Builds a plan and sticks to it.",
+      "opening": "any",
+      "elo": 2173,
+      "depth": 4,
+      "noise": 16,
+      "style": {
+        "attack": 0.79,
+        "safety": 0.81,
+        "centre": 0.69,
+        "material": 1
+      }
+    },
+    {
+      "id": "kelash",
+      "name": "Kelash",
+      "tagline": "Studies openings and remembers them.",
+      "opening": "any",
+      "elo": 2196,
+      "depth": 4,
+      "noise": 14,
+      "style": {
+        "attack": 0.8,
+        "safety": 0.81,
+        "centre": 0.7,
+        "material": 1
+      }
+    },
+    {
+      "id": "caleth",
+      "name": "Caleth",
+      "tagline": "Plays solid moves and hopes you blunder.",
+      "opening": "any",
+      "elo": 2220,
+      "depth": 4,
+      "noise": 12,
+      "style": {
+        "attack": 0.81,
+        "safety": 0.82,
+        "centre": 0.71,
+        "material": 1
+      }
+    },
+    {
+      "id": "oskinn",
+      "name": "Oskinn",
+      "tagline": "Happy to sacrifice a pawn for initiative.",
+      "opening": "any",
+      "elo": 2244,
+      "depth": 4,
+      "noise": 10,
+      "style": {
+        "attack": 0.81,
+        "safety": 0.83,
+        "centre": 0.71,
+        "material": 1
+      }
+    },
+    {
+      "id": "rhyash",
+      "name": "Rhyash",
+      "tagline": "Deep planning, slow and steady.",
+      "opening": "any",
+      "elo": 2268,
+      "depth": 4,
+      "noise": 9,
+      "style": {
+        "attack": 0.82,
+        "safety": 0.83,
+        "centre": 0.72,
+        "material": 1
+      }
+    },
+    {
+      "id": "prysos",
+      "name": "Prysos",
+      "tagline": "Enjoys trading pieces for fun.",
+      "opening": "any",
+      "elo": 2291,
+      "depth": 4,
+      "noise": 7,
+      "style": {
+        "attack": 0.83,
+        "safety": 0.84,
+        "centre": 0.73,
+        "material": 1
+      }
+    },
+    {
+      "id": "rhyard",
+      "name": "Rhyard",
+      "tagline": "Calm under pressure, rarely hurried.",
+      "opening": "any",
+      "elo": 2315,
+      "depth": 4,
+      "noise": 5,
+      "style": {
+        "attack": 0.84,
+        "safety": 0.85,
+        "centre": 0.74,
+        "material": 1
+      }
+    },
+    {
+      "id": "vorul",
+      "name": "Vorul",
+      "tagline": "Rarely makes a mistake in the endgame.",
+      "opening": "any",
+      "elo": 2339,
+      "depth": 4,
+      "noise": 3,
+      "style": {
+        "attack": 0.85,
+        "safety": 0.85,
+        "centre": 0.75,
+        "material": 1
+      }
+    },
+    {
+      "id": "brennmir",
+      "name": "Brennmir",
+      "tagline": "Quiet, careful, and patient.",
+      "opening": "any",
+      "elo": 2363,
+      "depth": 4,
+      "noise": 1,
+      "style": {
+        "attack": 0.85,
+        "safety": 0.86,
+        "centre": 0.75,
+        "material": 1
+      }
+    },
+    {
+      "id": "vorong",
+      "name": "Vorong",
+      "tagline": "Keeps the position closed and waits.",
+      "opening": "any",
+      "elo": 2386,
+      "depth": 4,
+      "noise": 0,
+      "style": {
+        "attack": 0.86,
+        "safety": 0.87,
+        "centre": 0.76,
+        "material": 1
+      }
+    },
+    {
+      "id": "oruul",
+      "name": "Oruul",
+      "tagline": "Precise and methodical in every phase.",
+      "opening": "any",
+      "elo": 2410,
+      "depth": 5,
+      "noise": 0,
+      "style": {
+        "attack": 0.87,
+        "safety": 0.87,
+        "centre": 0.77,
+        "material": 1
+      }
+    },
+    {
+      "id": "oskion",
+      "name": "Oskion",
+      "tagline": "Loves open files and open attacks.",
+      "opening": "any",
+      "elo": 2434,
+      "depth": 5,
+      "noise": 0,
+      "style": {
+        "attack": 0.88,
+        "safety": 0.88,
+        "centre": 0.78,
+        "material": 1
+      }
+    },
+    {
+      "id": "lorreth",
+      "name": "Lorreth",
+      "tagline": "Likes central pawns and knights.",
+      "opening": "any",
+      "elo": 2458,
+      "depth": 5,
+      "noise": 0,
+      "style": {
+        "attack": 0.89,
+        "safety": 0.89,
+        "centre": 0.79,
+        "material": 1
+      }
+    },
+    {
+      "id": "pellion",
+      "name": "Pellion",
+      "tagline": "Almost never loses a won position.",
+      "opening": "any",
+      "elo": 2481,
+      "depth": 5,
+      "noise": 0,
+      "style": {
+        "attack": 0.89,
+        "safety": 0.89,
+        "centre": 0.79,
+        "material": 1
+      }
+    },
+    {
+      "id": "sarard",
+      "name": "Sarard",
+      "tagline": "Attacks the king whenever possible.",
+      "opening": "any",
+      "elo": 2505,
+      "depth": 5,
+      "noise": 0,
+      "style": {
+        "attack": 0.9,
+        "safety": 0.9,
+        "centre": 0.8,
+        "material": 1
+      }
+    },
+    {
+      "id": "talulon",
+      "name": "Talulon",
+      "tagline": "Finds tactics, but not always the best one.",
+      "opening": "any",
+      "elo": 2529,
+      "depth": 5,
+      "noise": 0,
+      "style": {
+        "attack": 0.9,
+        "safety": 0.9,
+        "centre": 0.8,
+        "material": 1
+      }
+    },
+    {
+      "id": "uvelul",
+      "name": "Uvelul",
+      "tagline": "Punishes every slight inaccuracy.",
+      "opening": "any",
+      "elo": 2553,
+      "depth": 5,
+      "noise": 0,
+      "style": {
+        "attack": 0.9,
+        "safety": 0.9,
+        "centre": 0.8,
+        "material": 1
+      }
+    },
+    {
+      "id": "ikul",
+      "name": "Ikul",
+      "tagline": "Would rather win on time than on board.",
+      "opening": "any",
+      "elo": 2576,
+      "depth": 5,
+      "noise": 0,
+      "style": {
+        "attack": 0.9,
+        "safety": 0.9,
+        "centre": 0.8,
+        "material": 1
+      }
+    },
+    {
+      "id": "nevinn",
+      "name": "Nevinn",
+      "tagline": "Plays quickly and rarely looks back.",
+      "opening": "any",
+      "elo": 2600,
+      "depth": 5,
+      "noise": 0,
+      "style": {
+        "attack": 0.9,
+        "safety": 0.9,
+        "centre": 0.8,
+        "material": 1
+      }
+    },
+    {
+      "id": "zeneth",
+      "name": "Zeneth",
+      "tagline": "Still learning which piece moves how.",
+      "opening": "any",
+      "elo": 100,
+      "depth": 1,
+      "noise": 200,
+      "style": {
+        "attack": 0.2,
+        "safety": 0.3,
+        "centre": 0.1,
+        "material": 1
+      }
+    },
+    {
+      "id": "gorul",
+      "name": "Gorul",
+      "tagline": "Happy to play, slow to think.",
+      "opening": "any",
+      "elo": 110,
+      "depth": 1,
+      "noise": 198,
+      "style": {
+        "attack": 0.2,
+        "safety": 0.3,
+        "centre": 0.1,
+        "material": 1
+      }
+    },
+    {
+      "id": "talard",
+      "name": "Talard",
+      "tagline": "Gets excited about every capture.",
+      "opening": "any",
+      "elo": 120,
+      "depth": 1,
+      "noise": 196,
+      "style": {
+        "attack": 0.2,
+        "safety": 0.3,
+        "centre": 0.1,
+        "material": 1
+      }
+    },
+    {
+      "id": "vyrith",
+      "name": "Vyrith",
+      "tagline": "Forgets the rules, but tries hard.",
+      "opening": "any",
+      "elo": 130,
+      "depth": 1,
+      "noise": 194,
+      "style": {
+        "attack": 0.2,
+        "safety": 0.3,
+        "centre": 0.1,
+        "material": 1
+      }
+    },
+    {
+      "id": "xandor",
+      "name": "Xandor",
+      "tagline": "Loves a friendly game more than winning.",
+      "opening": "any",
+      "elo": 140,
+      "depth": 1,
+      "noise": 192,
+      "style": {
+        "attack": 0.2,
+        "safety": 0.3,
+        "centre": 0.1,
+        "material": 1
+      }
+    },
+    {
+      "id": "xanion",
+      "name": "Xanion",
+      "tagline": "Hopes you will take it easy on them.",
+      "opening": "any",
+      "elo": 150,
+      "depth": 1,
+      "noise": 190,
+      "style": {
+        "attack": 0.2,
+        "safety": 0.3,
+        "centre": 0.1,
+        "material": 1
+      }
+    },
+    {
+      "id": "mirven",
+      "name": "Mirven",
+      "tagline": "Still learning which piece moves how.",
+      "opening": "any",
+      "elo": 160,
+      "depth": 1,
+      "noise": 188,
+      "style": {
+        "attack": 0.2,
+        "safety": 0.3,
+        "centre": 0.1,
+        "material": 1
+      }
+    },
+    {
+      "id": "lorrax",
+      "name": "Lorrax",
+      "tagline": "Happy to play, slow to think.",
+      "opening": "any",
+      "elo": 170,
+      "depth": 1,
+      "noise": 186,
+      "style": {
+        "attack": 0.2,
+        "safety": 0.3,
+        "centre": 0.1,
+        "material": 1
+      }
+    },
+    {
+      "id": "oskdor",
+      "name": "Oskdor",
+      "tagline": "Gets excited about every capture.",
+      "opening": "any",
+      "elo": 180,
+      "depth": 1,
+      "noise": 184,
+      "style": {
+        "attack": 0.2,
+        "safety": 0.3,
+        "centre": 0.1,
+        "material": 1
+      }
+    },
+    {
+      "id": "ulong",
+      "name": "Ulong",
+      "tagline": "Forgets the rules, but tries hard.",
+      "opening": "any",
+      "elo": 190,
+      "depth": 1,
+      "noise": 182,
+      "style": {
+        "attack": 0.2,
+        "safety": 0.3,
+        "centre": 0.1,
+        "material": 1
+      }
+    },
+    {
+      "id": "rhoos",
+      "name": "Rhoos",
+      "tagline": "Loves a friendly game more than winning.",
+      "opening": "any",
+      "elo": 200,
+      "depth": 1,
+      "noise": 180,
+      "style": {
+        "attack": 0.2,
+        "safety": 0.3,
+        "centre": 0.1,
+        "material": 1
+      }
+    },
+    {
+      "id": "calion",
+      "name": "Calion",
+      "tagline": "Hopes you will take it easy on them.",
+      "opening": "any",
+      "elo": 210,
+      "depth": 1,
+      "noise": 178,
+      "style": {
+        "attack": 0.2,
+        "safety": 0.3,
+        "centre": 0.1,
+        "material": 1
+      }
+    },
+    {
+      "id": "uleth",
+      "name": "Uleth",
+      "tagline": "Still learning which piece moves how.",
+      "opening": "any",
+      "elo": 220,
+      "depth": 1,
+      "noise": 176,
+      "style": {
+        "attack": 0.2,
+        "safety": 0.3,
+        "centre": 0.1,
+        "material": 1
+      }
+    },
+    {
+      "id": "frixul",
+      "name": "Frixul",
+      "tagline": "Happy to play, slow to think.",
+      "opening": "any",
+      "elo": 230,
+      "depth": 1,
+      "noise": 174,
+      "style": {
+        "attack": 0.2,
+        "safety": 0.3,
+        "centre": 0.1,
+        "material": 1
+      }
+    },
+    {
+      "id": "oraax",
+      "name": "Oraax",
+      "tagline": "Gets excited about every capture.",
+      "opening": "any",
+      "elo": 240,
+      "depth": 1,
+      "noise": 172,
+      "style": {
+        "attack": 0.2,
+        "safety": 0.3,
+        "centre": 0.1,
+        "material": 1
+      }
+    },
+    {
+      "id": "veskvek",
+      "name": "Veskvek",
+      "tagline": "Forgets the rules, but tries hard.",
+      "opening": "any",
+      "elo": 250,
+      "depth": 1,
+      "noise": 170,
+      "style": {
+        "attack": 0.2,
+        "safety": 0.3,
+        "centre": 0.1,
+        "material": 1
+      }
+    },
+    {
+      "id": "harrek",
+      "name": "Harrek",
+      "tagline": "Loves a friendly game more than winning.",
+      "opening": "any",
+      "elo": 260,
+      "depth": 1,
+      "noise": 168,
+      "style": {
+        "attack": 0.2,
+        "safety": 0.3,
+        "centre": 0.1,
+        "material": 1
+      }
+    },
+    {
+      "id": "wyneth",
+      "name": "Wyneth",
+      "tagline": "Hopes you will take it easy on them.",
+      "opening": "any",
+      "elo": 270,
+      "depth": 1,
+      "noise": 166,
+      "style": {
+        "attack": 0.2,
+        "safety": 0.3,
+        "centre": 0.1,
+        "material": 1
+      }
+    },
+    {
+      "id": "lorrven",
+      "name": "Lorrven",
+      "tagline": "Still learning which piece moves how.",
+      "opening": "any",
+      "elo": 280,
+      "depth": 1,
+      "noise": 164,
+      "style": {
+        "attack": 0.2,
+        "safety": 0.3,
+        "centre": 0.1,
+        "material": 1
+      }
+    },
+    {
+      "id": "lorrulon",
+      "name": "Lorrulon",
+      "tagline": "Happy to play, slow to think.",
+      "opening": "any",
+      "elo": 290,
+      "depth": 1,
+      "noise": 162,
+      "style": {
+        "attack": 0.2,
+        "safety": 0.3,
+        "centre": 0.1,
+        "material": 1
+      }
+    },
+    {
+      "id": "vyrul",
+      "name": "Vyrul",
+      "tagline": "Gets excited about every capture.",
+      "opening": "any",
+      "elo": 300,
+      "depth": 1,
+      "noise": 160,
+      "style": {
+        "attack": 0.2,
+        "safety": 0.3,
+        "centre": 0.1,
+        "material": 1
+      }
+    },
+    {
+      "id": "prysmir",
+      "name": "Prysmir",
+      "tagline": "Forgets the rules, but tries hard.",
+      "opening": "any",
+      "elo": 310,
+      "depth": 1,
+      "noise": 158,
+      "style": {
+        "attack": 0.2,
+        "safety": 0.3,
+        "centre": 0.1,
+        "material": 1
+      }
+    },
+    {
+      "id": "korion",
+      "name": "Korion",
+      "tagline": "Loves a friendly game more than winning.",
+      "opening": "any",
+      "elo": 320,
+      "depth": 1,
+      "noise": 156,
+      "style": {
+        "attack": 0.2,
+        "safety": 0.3,
+        "centre": 0.1,
+        "material": 1
+      }
+    },
+    {
+      "id": "dorrulon",
+      "name": "Dorrulon",
+      "tagline": "Hopes you will take it easy on them.",
+      "opening": "any",
+      "elo": 330,
+      "depth": 1,
+      "noise": 154,
+      "style": {
+        "attack": 0.2,
+        "safety": 0.3,
+        "centre": 0.1,
+        "material": 1
+      }
+    },
+    {
+      "id": "yorax",
+      "name": "Yorax",
+      "tagline": "Still learning which piece moves how.",
+      "opening": "any",
+      "elo": 340,
+      "depth": 1,
+      "noise": 152,
+      "style": {
+        "attack": 0.2,
+        "safety": 0.3,
+        "centre": 0.1,
+        "material": 1
+      }
+    },
+    {
+      "id": "sarash",
+      "name": "Sarash",
+      "tagline": "Happy to play, slow to think.",
+      "opening": "any",
+      "elo": 350,
+      "depth": 1,
+      "noise": 150,
+      "style": {
+        "attack": 0.2,
+        "safety": 0.3,
+        "centre": 0.1,
+        "material": 1
+      }
+    },
+    {
+      "id": "ulard",
+      "name": "Ulard",
+      "tagline": "Gets excited about every capture.",
+      "opening": "any",
+      "elo": 360,
+      "depth": 1,
+      "noise": 148,
+      "style": {
+        "attack": 0.2,
+        "safety": 0.3,
+        "centre": 0.1,
+        "material": 1
+      }
+    },
+    {
+      "id": "halyr",
+      "name": "Halyr",
+      "tagline": "Forgets the rules, but tries hard.",
+      "opening": "any",
+      "elo": 370,
+      "depth": 1,
+      "noise": 146,
+      "style": {
+        "attack": 0.2,
+        "safety": 0.3,
+        "centre": 0.1,
+        "material": 1
+      }
+    },
+    {
+      "id": "nevdor",
+      "name": "Nevdor",
+      "tagline": "Loves a friendly game more than winning.",
+      "opening": "any",
+      "elo": 380,
+      "depth": 1,
+      "noise": 144,
+      "style": {
+        "attack": 0.2,
+        "safety": 0.3,
+        "centre": 0.1,
+        "material": 1
+      }
+    },
+    {
+      "id": "ikek",
+      "name": "Ikek",
+      "tagline": "Hopes you will take it easy on them.",
+      "opening": "any",
+      "elo": 390,
+      "depth": 1,
+      "noise": 142,
+      "style": {
+        "attack": 0.2,
+        "safety": 0.3,
+        "centre": 0.1,
+        "material": 1
+      }
+    },
+    {
+      "id": "vorax",
+      "name": "Vorax",
+      "tagline": "Gentle beginner who is still learning.",
+      "opening": "any",
+      "elo": 250,
+      "depth": 1,
+      "noise": 150,
+      "style": {
+        "attack": 0.2,
+        "safety": 0.3,
+        "centre": 0.1,
+        "material": 1
+      }
+    },
+    {
+      "id": "rhoow",
+      "name": "Rhoow",
+      "tagline": "Loves his queen a little too much.",
+      "opening": "any",
+      "elo": 250,
+      "depth": 1,
+      "noise": 150,
+      "style": {
+        "attack": 0.2,
+        "safety": 0.3,
+        "centre": 0.1,
+        "material": 1
+      }
+    },
+    {
+      "id": "ikvek",
+      "name": "Ikvek",
+      "tagline": "Hangs pieces with great enthusiasm.",
+      "opening": "any",
+      "elo": 250,
+      "depth": 1,
+      "noise": 150,
+      "style": {
+        "attack": 0.2,
+        "safety": 0.3,
+        "centre": 0.1,
+        "material": 1
+      }
+    },
+    {
+      "id": "mazima",
+      "name": "Mazima",
+      "tagline": "Steady, but still finding his feet.",
+      "opening": "any",
+      "elo": 400,
+      "depth": 1,
+      "noise": 150,
+      "style": {
+        "attack": 0.2,
+        "safety": 0.3,
+        "centre": 0.1,
+        "material": 1
+      }
+    },
+    {
+      "id": "lummir",
+      "name": "Lummir",
+      "tagline": "Gets very upset about country openings.",
+      "opening": "any",
+      "elo": 2300,
+      "depth": 2,
+      "noise": 60,
+      "style": {
+        "attack": 0.83,
+        "safety": 0.84,
+        "centre": 0.73,
+        "material": 1
+      }
+    }
+  ]
+}
